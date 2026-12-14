@@ -43,10 +43,16 @@ files.update('zombozo/'+s['atlas'] for s in zombozo['sheets'])
 files.update('zombozo/'+c['atlas'] for g in zombozo['props'] for c in g['clips'])
 files.update('zombozo/'+c['atlas'] for c in zombozo['shared'])
 
+desert=Path('BLITZWOLFER_V46_INSTALLABLE/desierto-blitz')
+manifest=json.loads((root/desert/'assets-manifest.json').read_text())
+for group in [*manifest['world'].values(),manifest['robot'].values(),manifest['alpha'].values(),[manifest['worm']]]:
+    files.update(str(desert/file) for file in group)
+
 reports={}
-for name,file in [('zombozo',f'artifacts/v{version}/zombozo-review.json'),('adventure',f'artifacts/v{version}/adventure-review.json'),('audio',f'artifacts/v{version}/audio-review.json'),('recovery',f'artifacts/v{version}/recovery-review.json'),('menu',f'artifacts/v{version}/menu-review.json'),('combat',f'artifacts/v{version}/combat-review.json'),('boss',f'artifacts/v{version}/boss-review.json'),('hud',f'artifacts/v{version}/hud-review.json'),('secrets',f'artifacts/v{version}/secrets-review.json'),('campaign','artifacts/campaign/browser-review.json'),('skills','artifacts/v33/browser-review.json'),('render','artifacts/v33/final-render-review.json'),('targeting','artifacts/targeting/browser-review.json')]:
+for name,file in [('desert',f'artifacts/v{version}/desert-review.json'),('zombozo',f'artifacts/v{version}/zombozo-review.json'),('adventure',f'artifacts/v{version}/adventure-review.json'),('audio',f'artifacts/v{version}/audio-review.json'),('recovery',f'artifacts/v{version}/recovery-review.json'),('menu',f'artifacts/v{version}/menu-review.json'),('combat',f'artifacts/v{version}/combat-review.json'),('boss',f'artifacts/v{version}/boss-review.json'),('hud',f'artifacts/v{version}/hud-review.json'),('secrets',f'artifacts/v{version}/secrets-review.json'),('campaign','artifacts/campaign/browser-review.json'),('skills','artifacts/v33/browser-review.json'),('render','artifacts/v33/final-render-review.json'),('targeting','artifacts/targeting/browser-review.json')]:
     reports[name]=json.loads((root/file).read_text())
     assert reports[name].get('passed'),f'Validation missing: {name}'
+assert reports['desert']['phases']==[1,2,3] and reports['desert']['persistentDNA']
 assert reports['zombozo']['afterFinalCircusWaveOnly'] and reports['zombozo']['phases']==[1,2,3]
 assert reports['zombozo']['physicalDNAPickup'] and reports['zombozo']['isolatedPersistentUnlock']
 assert reports['zombozo']['pendingDNAResumesWithoutRefight'] and reports['zombozo']['destructibleBoxAndVulnerability']

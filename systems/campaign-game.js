@@ -19,7 +19,7 @@ function campaignMovePlayer(x,y){
  const hit=dummyList.find(d=>d.alive&&!d.intangible&&d.spawnLeft<=0&&d!==ghostAction.grab?.target&&((next.x-d.x)/((d.radius||16)+radius))**2+((next.y-d.y)/((d.radius||16)*.4+radius*.4))**2<1);
  if(!hit){player.x=next.x;player.y=next.y;}else{const slide=campaign.move(before,0,y-before.y,radius,props);player.y=slide.y;}
 }
-function campaignCanEnter(){return assetsReady&&!comicOpen&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen&&player.mode==='idle'&&!evolutionCasting()&&speedAction.phase==='idle'&&cannonAction.phase==='idle'&&ghostAction.phase==='idle'&&stats.health>0;}
+function campaignCanEnter(){return !window.BlitzDesert?.rewardOpen&&assetsReady&&!comicOpen&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen&&player.mode==='idle'&&!evolutionCasting()&&speedAction.phase==='idle'&&cannonAction.phase==='idle'&&ghostAction.phase==='idle'&&stats.health>0;}
 function campaignResetEffects(){
  healthPickups.clear();
  evolutionCancelSkill();cancelSpeedAbility();cancelCannonAbility();cancelGhostAbility();cancelStinkAction(true);cancelWildAction(true);cancelWolfAction(true);cancelUpgradeAction(true);

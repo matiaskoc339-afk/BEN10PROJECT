@@ -1,4 +1,16 @@
-# BEN 10: Omnitrix Fragmentado · Demo PC V44
+# BEN 10: Omnitrix Fragmentado · Demo PC V47
+
+## El aullido del desierto
+
+**Abre el `index.html` de la raíz** con las carpetas del juego a su lado. El mundo 3 ya está integrado. Los instaladores de V45/V46 y la copia de V44 en `FASE 3` se conservan como referencia.
+
+Al vencer al Rey Eterno, elige **Blitzwolfer Alfa** en el selector. Sigue el rastro de los robots de Vilgax por el pueblo, esquiva los gusanos en las dunas y entra en la cueva. Tras vencer al Alfa, recoge la muestra verde y pulsa **R → 9** para transformarte. La campaña guarda por separado el combate, la muestra pendiente y la victoria.
+
+Para visitar el nivel desde una partida nueva, salta el cómic con **Esc**, pulsa **F1** y elige **Probar el desierto**. Los saltos de prueba no guardan recompensas ni progreso. Usa **F1 → Volver a mi partida guardada** para salir.
+
+Consulta [la ruta, el combate y las pruebas de V47](docs/v47-desierto.md).
+
+## Versiones anteriores
 
 V44 incorpora el **combate de Zombozo al final de la tercera ruta del circo**, después del último grupo de payasos. Tiene tres fases: secuaces mientras espera en su asiento, trucos con el cristal de Fantasmático y una fase furiosa con una caja sorpresa que hay que destruir. Tras su caída, acércate al ADN para desbloquear a **Fantasmático**. Incluye checkpoint del jefe, reintentos y guardado del ADN por espacio. Consulta [el combate y las comprobaciones](docs/v44-zombozo.md).
 
@@ -18,7 +30,7 @@ V39 mantiene en secreto los ADN no recuperados. El reloj usa un nuevo retrato in
 
 V38 renueva la ventana de habilidades con el estilo arcade del juego: marco metálico, emblema del Omnitrix, retratos de los aliens, indicadores de ADN y una plataforma para la vista previa de combate. Los nodos tienen iconos propios, costes legibles y una marca al aprenderlos. El árbol se abre completo y se acerca al seleccionar una mejora; el progreso de cada alien aparece junto al título. Consulta [los controles y la validación del nuevo HUD](docs/v38-hud.md).
 
-V37 añade al **Rey Eterno** en el último tramo del laboratorio, después de despejar la última oleada. Su vida tiene tres fases: armadura cristalina con defensa rompible, furia con embestidas y esquivas, y retirada sin cristal con ayudantes básicos. Solo **Cuatro Brazos y Fuego** están disponibles al empezar. Derrotar al rey y terminar su caída desbloquea a **Diamante**, con una pantalla de recompensa y guardado persistente. Los otros siete aliens del catálogo permanecen bloqueados.
+V37 añade al **Rey Eterno** en el último tramo del laboratorio, después de despejar la última oleada. Su vida tiene tres fases: armadura cristalina con defensa rompible, furia con embestidas y esquivas, y retirada sin cristal con ayudantes básicos. Solo **Cuatro Brazos y Fuego** están disponibles al empezar. Derrotar al rey y terminar su caída desbloquea a **Diamante**, con una pantalla de recompensa y guardado persistente. En V37 los otros siete aliens permanecían bloqueados. V44 y V47 incorporan las recompensas de Fantasmático y Blitzwolfer.
 
 La vida máxima sigue en **50 PV** para Ben y los diez aliens. Desde V41, Ben conserva su vida anterior mientras la transformación recibe daño; el alien comienza con la misma vida que tenía Ben. Las defensas de cada alien siguen siendo distintas. El reloj tiene **90 de energía**, los ataques de Ben hacen menos daño y los caballeros coordinan mejor sus movimientos a medida que avanza el recorrido.
 
@@ -46,6 +58,7 @@ Extrae toda la carpeta y abre [index.html](index.html) en Chrome, Edge o Firefox
 | Volver a Ben | T |
 | Árbol de habilidades | K |
 | Habilidad aprendida | F |
+| Panel de pruebas y acceso temporal al desierto | F1 |
 | Añadir puntos para probar | F9 |
 
 El prólogo mantiene su fondo blanco, «Da clic» y avance automático. Esc permite entrar directamente a la demo.
@@ -98,7 +111,7 @@ El [visor de arte](mapas/index.html) y la [documentación de capas](mapas/README
 
 Los [sprites de Caballeros Eternos](enemigos/index.html) se revisan en un visor separado: cinco especialidades con tres rangos y dos campeones con hacha, con reposo, caminata, dos acciones, golpe y derrota. El [catálogo](enemigos/catalogo.html) permite ver las 17 variantes juntas. El juego utiliza sus atlas y animaciones en el combate. Consulta [los archivos y sus anclajes](enemigos/README.md).
 
-Consulta [el combate del jefe y los desbloqueos de V37](docs/v37-rey-eterno.md), [los ajustes de vida, reloj e IA de V36](docs/v36-balance.md) y [el sistema de encuentros](docs/v35-combate.md). Las pruebas de combate se ejecutan con `npm run test:combat` y `npm run test:boss`; `npm run test:secrets` comprueba las identidades ocultas. `npm run package:campaign` genera el ZIP completo de V39 para jugar sin conexión.
+Consulta [el combate del jefe y los desbloqueos de V37](docs/v37-rey-eterno.md), [los ajustes de vida, reloj e IA de V36](docs/v36-balance.md) y [el sistema de encuentros](docs/v35-combate.md). Las pruebas de combate se ejecutan con `npm run test:combat` y `npm run test:boss`; `npm run test:secrets` comprueba las identidades ocultas. `npm run package:campaign` genera el ZIP completo de la versión actual para jugar sin conexión.
 
 ## Rey Eterno · arte del jefe final
 

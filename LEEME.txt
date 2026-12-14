@@ -1,4 +1,4 @@
-BEN 10: OMNITRIX FRAGMENTADO - DEMO PC V44
+BEN 10: OMNITRIX FRAGMENTADO - DEMO PC V47
 
 Extrae toda la carpeta y abre index.html en Chrome o Edge. Conserva las subcarpetas junto al HTML: contienen los mapas, sprites y sonidos. No requiere instalar el juego.
 
@@ -10,7 +10,7 @@ CONTROLES NORMALES
 - Click izquierdo: ataque leve.
 - Click derecho: fuerte/especial, según el alien.
 - Espacio: dash.
-- R: abrir el Omnitrix. 1: Cuatro Brazos; 2: Fuego; 4: Diamante; 6: Fantasmático, después de conseguir sus ADN.
+- R: abrir el Omnitrix. 1: Cuatro Brazos; 2: Fuego; 4: Diamante; 6: Fantasmático; 9: Blitzwolfer, después de conseguir sus ADN.
 - T o centro del Omnitrix: volver a Ben.
 - K: arbol de habilidades de tus aliens.
 - F: técnica desbloqueada del alien.
@@ -21,6 +21,15 @@ CONTROLES NORMALES
 ELIGE A TU SIGUIENTE RIVAL
 Tras derrotar al Rey Eterno, pulsa Continuar en la recompensa de Diamante para abrir el selector. Si eliges Probar a Diamante, la salida del laboratorio también permite abrirlo después.
 
+EL AULLIDO DEL DESIERTO
+Elige a Blitzwolfer Alfa. Avanza por el Pueblo Fronterizo, el Mar de Dunas y la Cueva del Alfa. Derrota las patrullas y pulsa E o Enter en cada salida. Si la arena tiembla, sal del círculo antes de que emerja el gusano.
+El Alfa señala dónde atacará. Esquiva de lado las embestidas y sal del cono del aullido. Cuando se detenga, contraataca para infligir un 50 % más de daño.
+Acércate al cristal verde para obtener el ADN del lobo. Pulsa R y después 9 para transformarte. Puedes volver al selector desde la recompensa o por la salida de la cueva.
+
+PRUEBA RÁPIDA SIN GUARDAR
+En una partida nueva, pulsa Esc para saltar el cómic. Cuando puedas moverte, pulsa F1 y elige Probar el desierto. Con F1 también puedes ir a la Cueva del Alfa y probar el jefe. Para salir, elige Volver a mi partida guardada. Para conservar el ADN, juega desde el selector de rivales sin saltos.
+
+CIRCO DE ZOMBOZO
 Elige a Zombozo. Llegarás a la entrada caminable de su circo: acércate a la puerta y pulsa E/Enter o el botón para entrar. Hay tres actos con oleadas de enemigos. El primer coloso aparece como minijefe; los siguientes son enemigos normales. Las variantes locas aparecen más adelante.
 
 Las bombas explosivas hacen daño de area. El acido quita vida poco a poco, pero no mata por si solo. El confeti no daña a Ben y puede curar a los payasos cercanos.
@@ -35,6 +44,6 @@ Los espejos conectan los tres actos mediante dos secciones de plataformas. Dentr
 Hay fosos, trampas y un punto de control. La segunda ruta añade más peligros y una plataforma móvil. Caer en un foso hace daño y te devuelve al punto de control. Perder toda la vida permite reintentar desde allí. La vida restante se conserva al regresar al mundo normal.
 
 ALCANCE DE ESTA VERSION
-Incluye el recorrido de los Caballeros Eternos y su Rey, el selector de villanos, tres actos del circo, dos rutas de espejos y el combate de Zombozo. Tras recoger su ADN puedes volver al selector. La ruta del villano final sigue reservada para las próximas historias.
+Incluye el recorrido de los Caballeros Eternos y su Rey, el selector de villanos, tres actos del circo, dos rutas de espejos y los combates de Zombozo y Blitzwolfer Alfa con sus respectivos recorridos. Tras recoger su ADN puedes volver al selector. La ruta del villano final sigue reservada para las próximas historias.
 
 ZOMBOZO: al final del tercer acto, tras el último combate. Vence a sus secuaces y sus tres fases. Rompe la caja sorpresa antes de que explote. Tras su caída, acércate al ADN para recuperar a Fantasmático (R → 6). El jefe y el ADN pendiente de recoger tienen punto de control.

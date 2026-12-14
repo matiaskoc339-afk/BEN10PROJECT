@@ -23,7 +23,7 @@ if(typeof Ben10SaveBank?.activate==='function'){
  Ben10SaveBank.activate=function(...args){if(testing&&!restoring){testing=false;originSlot=null;$('devTravelBadge').hidden=true;}return originalActivate(...args)};
 }
 const previousUpdate=update;
-update=function(dt){if(open)return;return previousUpdate(dt)};
+update=function(dt){if(open||window.BlitzDesert?.rewardOpen)return;return previousUpdate(dt)};
 
 const wrapper=document.createElement('section');wrapper.id=ID;wrapper.hidden=true;wrapper.setAttribute('role','dialog');wrapper.setAttribute('aria-modal','true');wrapper.setAttribute('aria-label','Panel de desarrollador, salto de zonas');
 wrapper.innerHTML=`<div class="dev-travel-window"><header class="dev-travel-header"><div><small>OMNITRIX · HERRAMIENTAS DE DESARROLLO</small><h2>Salto de zonas <kbd>F1</kbd></h2></div><button type="button" id="devTravelClose" aria-label="Cerrar panel">✕</button></header><div class="dev-travel-info"><strong id="devTravelWorld">MUNDO</strong><span id="devTravelCurrent">Zona actual</span></div><p class="dev-travel-help">Elige un tramo y un punto para probarlo. Se omiten los combates anteriores, pero <b>no se regalan ADN ni victorias</b>.</p><div class="dev-travel-zones" id="devTravelZones"></div><div class="dev-travel-points" id="devTravelPoints"></div><div class="dev-travel-footer"><div class="dev-travel-warning" id="devTravelWarning">Los saltos activan un modo de pruebas temporal: no se sobrescribe tu partida.</div><div class="dev-travel-actions"><button type="button" id="devTravelRestore">Volver a mi partida guardada</button><button type="button" id="devTravelExit">Cerrar <kbd>Esc</kbd></button></div></div></div>`;
@@ -39,6 +39,25 @@ function draw(){const s=story();if(!s)return;
  zoneNames[s].forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.className='dev-travel-zone'+(chosen===i?' selected':'');b.textContent=(i+1)+' · '+name;b.setAttribute('aria-pressed',String(chosen===i));b.addEventListener('click',()=>{chosen=i;draw()});container.append(b)});
  const points=$('devTravelPoints');points.replaceChildren();
  for(const p of checkpoints){const b=document.createElement('button');b.type='button';b.className='dev-travel-point';b.innerHTML=`<span class="dev-travel-symbol">${p.icon}</span><span><strong>${p.name}</strong><small>${p.note}</small></span>`;b.addEventListener('click',()=>jump(chosen,p.id));points.append(b)}
+ if(s!=='desert'){
+  const practice=document.createElement('button');
+  practice.type='button';practice.id='devPracticeDesert';practice.className='dev-travel-point';
+  practice.innerHTML='<span class="dev-travel-symbol">Ⅲ</span><span><strong>Probar el desierto</strong><small>Entrar al pueblo sin alterar la campaña</small></span>';
+  practice.addEventListener('click',()=>{
+   if(!canOpen())return;
+   activateTests();hide();cleanMirror();
+   adventureStopVoice();adventure.dialogueLeft=0;$('circusDialogue').hidden=true;
+   adventure.eternalsCleared=true;
+   adventure.alphaDefeated=false;
+   stats.setHealth(stats.config.maxHealth);
+   returnToBen();
+   stats.setHealth(stats.config.maxHealth);
+   stats.energy=stats.config.maxEnergy;stats.rechargeLocked=false;stats.rechargeLeft=0;
+   enemyUI.defeat.hidden=true;
+   window.BlitzDesert.enter();
+  });
+  points.append(practice);
+ }
  if(chosen===2){const boss=document.createElement('button');boss.type='button';boss.className='dev-travel-point dev-travel-boss';boss.innerHTML='<span class="dev-travel-symbol">★</span><span><strong>Probar jefe final</strong><small>Omite todas las oleadas; aparece el jefe sin desbloquear el ADN</small></span>';boss.addEventListener('click',()=>jump(2,'boss'));points.append(boss)}
  $('devTravelRestore').disabled=!testing;$('devTravelWarning').textContent=testing?'MODO PRUEBAS ACTIVO · Los saltos no se guardan. Usa «Volver a mi partida» para restaurar tus datos.':'Al realizar un salto se activa el modo pruebas: tu partida guardada no se sobrescribe.';
 }
@@ -103,7 +122,13 @@ window.addEventListener('keydown',event=>{
  if(event.key==='F1'){event.preventDefault();event.stopImmediatePropagation();if(open)hide();else show();return}
  if(!open)return;
  if(event.key==='Escape'){event.preventDefault();event.stopImmediatePropagation();hide();return}
- if(['Tab','Shift','Enter',' ','ArrowUp','ArrowDown'].includes(event.key))return;
+ if(event.key==='Tab'){
+  const controls=[...wrapper.querySelectorAll('button:not(:disabled)')];
+  const index=controls.indexOf(document.activeElement);
+  controls[(index+controls.length+(event.shiftKey?-1:1))%controls.length].focus();
+  event.preventDefault();event.stopImmediatePropagation();return;
+ }
+ if(['Shift','Enter',' '].includes(event.key)){event.stopPropagation();return}
  event.preventDefault();event.stopImmediatePropagation();
 },true);
 // Si el jugador regresa al menú durante una prueba, el guardado permanece inalterado.

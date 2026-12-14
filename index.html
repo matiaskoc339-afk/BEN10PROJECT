@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#101b17" />
-<title>BEN 10 — Omnitrix Fragmentado · V44</title>
+<title>BEN 10 — Omnitrix Fragmentado · V47</title>
 <style>
 :root { color-scheme: dark; --green:#aaff55; --forest:#1c2e25; --edge:#6dc94a; --ink:#0b100e; }
 * { box-sizing:border-box;  }
@@ -156,6 +156,76 @@ body.main-menu-active #routeHint,body.comic-active #routeHint,body.wheel-active 
 
 #zombozoHUD{position:fixed;bottom:19px;left:50%;transform:translateX(-50%);width:min(570px,64vw);padding:11px 15px 8px;background:linear-gradient(110deg,#20152bf5,#111b20f5);border:2px solid #b8a0c2;box-shadow:0 0 0 3px #16121e,0 7px 23px #0007;z-index:9;color:#f4e8dd;pointer-events:none;font-family:'Trebuchet MS',Arial,sans-serif}#zombozoHUD[hidden],#zombozoReward[hidden],#zombozoBoxWarning[hidden]{display:none}#zombozoHUD header{display:flex;justify-content:space-between;gap:18px;font:9px Consolas,monospace;letter-spacing:2px;color:#b8d6c9}#zombozoHUD header b{font-weight:normal;color:#e2c17c}.zombozo-name{display:flex;justify-content:space-between;align-items:center;margin:6px 0;gap:12px}.zombozo-name strong{font-size:19px;letter-spacing:4px}.zombozo-name small{font:9px Consolas,monospace;color:#c7bcce;text-align:right}.zombozo-health{height:15px;position:relative;background:#130d1b;border:1px solid #957e9f;overflow:hidden}.zombozo-health i{position:absolute;inset:0;transform-origin:left;background:repeating-linear-gradient(100deg,#a54769,#a54769 12px,#bb5771 13px,#bb5771 15px);transition:width .12s}.zombozo-health span{position:absolute;inset:0;text-align:center;font:bold 10px/15px Consolas,monospace;text-shadow:1px 1px #000}.zombozo-phases{display:flex;gap:4px;margin-top:5px}.zombozo-phases i{height:3px;flex:1;background:#494052}.zombozo-phases i.current{background:#b5e6be}#zombozoHUD[data-phase="3"]{border-color:#d8a1af}#zombozoHUD[data-phase="3"] .zombozo-health i{filter:hue-rotate(18deg) saturate(1.35)}#zombozoBoxWarning{display:flex;justify-content:space-between;margin:8px -15px -8px;padding:8px 15px;background:#2c1629;border-top:1px solid #be8b98;font:10px Consolas,monospace;color:#f0bf8c}#zombozoBoxWarning.urgent{background:#562430;color:#ffe5c0}#zombozoReward{position:fixed;inset:0;z-index:85;display:grid;place-items:center;background:#071912d9;color:#edf6df;text-align:center;font-family:'Trebuchet MS',Arial,sans-serif}#zombozoReward>div{width:min(440px,80vw);padding:28px;background:linear-gradient(135deg,#23382f,#12221e);border:2px solid #a2c889;box-shadow:0 0 0 6px #101e17,0 0 90px #80d58a22}#zombozoReward>div>span{font:10px Consolas,monospace;letter-spacing:2px;color:#b1d68d}#zombozoReward canvas{display:block;margin:18px auto 0;width:128px;height:128px;image-rendering:pixelated}#zombozoReward h2{font-size:27px;letter-spacing:3px;margin:10px 0}#zombozoReward p{font-size:13px;color:#c6d7c2;line-height:1.7}#zombozoReward button{display:block;width:100%;padding:12px;margin-top:12px;background:#a9ce83;color:#132215;border:1px solid #c8e2a3;font:bold 13px Arial,sans-serif;cursor:pointer}#zombozoReward button+button{background:#243b2d;color:#deebd0;border-color:#67825d}#zombozoReward button:focus-visible{outline:3px solid white;outline-offset:4px}.zombozo-combat #campaignStatus{max-width:250px}.main-menu-active #zombozoHUD,.villain-select #zombozoHUD,.comic-active #zombozoHUD{visibility:hidden}@media(max-height:780px){#zombozoHUD{bottom:8px;padding-top:7px;padding-bottom:6px}.zombozo-name{margin:4px 0}.zombozo-name strong{font-size:16px}#zombozoReward>div{padding:19px}#zombozoReward canvas{margin-top:10px;width:100px;height:100px}}
 
+/* Mundo 3 · Interfaz y selector, conservando el HUD nativo */
+.villain-grid:has(#chooseDesert){grid-template-columns:1fr 1fr}
+.villain-grid:has(#chooseDesert) .villain-future{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.desert-villain-card{border-color:#e1ac78!important;background:#302018!important}
+.desert-villain-card>span{color:#e5ba89!important}
+.desert-villain-card>b{background:#dba56e!important;color:#332017!important}
+.desert-villain-card img{object-position:center 30%}
+#desertBossHUD{position:fixed;z-index:12;left:50%;top:24px;transform:translateX(-50%);width:min(640px,75vw);background:linear-gradient(135deg,#211e2ae9,#161421ed);border:2px solid #d5a6b9;box-shadow:0 0 0 4px #070a0b,0 9px 34px #0009;color:#f5e6e8;padding:10px 14px 12px;font-family:Consolas,monospace;pointer-events:none}
+#desertBossHUD[hidden],#desertStun[hidden],#desertReward[hidden]{display:none!important}
+.desert-boss-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.desert-boss-head span{font-size:9px;letter-spacing:1px;color:#dcc1c7}
+.desert-boss-head strong{font-size:15px;letter-spacing:2px;color:#ffdbda}
+.desert-boss-head em{font-size:10px;color:#fcce8f;font-style:normal;white-space:nowrap}
+.desert-boss-track{height:13px;margin:10px 0 7px;border:1px solid #b38a90;background:#120d18;box-shadow:inset 0 0 8px #0008}
+.desert-boss-track i{display:block;background:linear-gradient(90deg,#8e3c68,#f1a7ab);height:100%;width:100%;box-shadow:0 0 12px #dc7295;transition:width .1s}
+#desertBossNotice{font-size:11px;color:#d8bfc9;letter-spacing:.6px}
+#desertStun{position:fixed;z-index:16;top:130px;left:50%;transform:translateX(-50%);padding:10px 16px;color:#f5ddfd;background:#2b1747e6;border:1px solid #ba90f3;box-shadow:0 0 24px #ad73e580;font:700 14px Consolas,monospace;letter-spacing:1px}
+#desertReward{position:fixed;inset:0;z-index:94;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#4b382ce8,#06080beF);padding:18px}
+.desert-reward-shell{display:grid;grid-template-columns:minmax(150px,250px) minmax(220px,425px);max-width:min(770px,95vw);background:#14231c;color:#e9efd8;border:3px solid #abce80;box-shadow:0 12px 60px #000a,0 0 0 5px #1a130f}
+.desert-reward-shell>img{width:100%;height:100%;min-height:250px;object-fit:cover}
+.desert-reward-shell>div{padding:30px 22px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.desert-reward-shell span{font:11px Consolas,monospace;color:#b8e17c;letter-spacing:2px}
+.desert-reward-shell h2{font:700 26px 'Trebuchet MS',Arial,sans-serif;margin:0;color:#e7ffd0}
+.desert-reward-shell p{font:14px/1.6 Arial,sans-serif;margin:0 0 12px;color:#b9c7b3}
+.desert-reward-shell button{display:block;padding:12px 14px;border:1px solid #94c67c;background:#2e4829;color:#ecf9e0;cursor:pointer;font:700 12px Consolas,monospace}
+.desert-reward-shell button:hover{background:#4c6933}
+body.desert-active #villainHub:not([hidden]){background:radial-gradient(ellipse at 40% 20%,#5c4336,#070e0deb 85%)}
+@media(max-width:620px){.villain-grid:has(#chooseDesert){grid-template-columns:1fr}.villain-grid:has(#chooseDesert) .villain-future{grid-column:auto;grid-template-columns:1fr}.desert-reward-shell{grid-template-columns:1fr}.desert-reward-shell>img{height:145px;min-height:145px}.desert-reward-shell>div{padding:15px}.desert-reward-shell h2{font-size:20px}#desertBossHUD{width:90vw;top:6px}.desert-boss-head{flex-wrap:wrap}}
+
+/* Mantener despejadas la vida de Ben y las señales de los ataques. */
+#desertBossHUD{top:auto;bottom:18px;width:min(545px,60vw);padding:10px 15px;pointer-events:none}
+#desertStun{top:17%;padding:7px 11px;pointer-events:none}
+#desertSignal{position:fixed;z-index:7;bottom:20px;left:50%;transform:translateX(-50%);width:min(550px,65vw);padding:12px 18px;background:linear-gradient(100deg,#25190ff5,#171916ef);border:1px solid #a97748;border-left:4px solid #f6b365;box-shadow:0 6px 24px #0006;color:#fff2da;font:15px/1.4 'Trebuchet MS',sans-serif;pointer-events:none}
+#desertSignal strong{display:block;color:#ffc482;font:700 11px Consolas,monospace;letter-spacing:1.5px;margin-bottom:5px}
+#desertSignal[hidden],.main-menu-active #desertSignal,.main-menu-active #desertBossHUD,.main-menu-active #desertStun,.main-menu-active #devTravelBadge,.villain-select #desertSignal,.villain-select #desertBossHUD{display:none}
+.desert-reward-shell button:focus-visible{outline:3px solid #d6ff93;outline-offset:3px}
+@media(max-height:800px){
+ .villain-grid:has(#chooseDesert){gap:12px}
+ .villain-grid:has(#chooseDesert) .villain-future>div{padding:8px;min-height:0}
+ .villain-grid:has(#chooseDesert) .villain-card img{height:clamp(85px,20vh,155px)}
+ #desertBossHUD{bottom:10px;padding:7px 13px}
+ .desert-boss-track{margin:5px 0;height:10px}
+}
+/* Panel de pruebas F1. Independiente del panel F9 de puntos. */
+#devTravelPanel[hidden],#devTravelBadge[hidden]{display:none!important}
+#devTravelPanel{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:rgba(1,8,8,.85);color:#e6ffd9;font-family:'Trebuchet MS',Arial,sans-serif}
+.dev-travel-window{width:min(860px,95vw);max-height:92vh;overflow:auto;padding:20px 22px 18px;background:linear-gradient(135deg,#18352b,#0b1815 80%);border:2px solid #94d65a;box-shadow:0 0 0 5px #08140d,0 0 50px #000b}
+.dev-travel-header,.dev-travel-info,.dev-travel-actions{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.dev-travel-header small{font:10px Consolas,monospace;letter-spacing:1.5px;color:#a3e883}
+.dev-travel-header h2{font-size:27px;margin:5px 0 11px;letter-spacing:1px}
+.dev-travel-header kbd,.dev-travel-actions kbd{font:11px Consolas,monospace;border:1px solid #718a65;background:#102417;padding:3px 6px;color:#c6ffa6}
+#devTravelClose{font-size:20px;color:#d7f3d0;background:#29442e;border:1px solid #618753;width:36px;height:36px}
+.dev-travel-info{border-top:1px solid #648250;border-bottom:1px solid #648250;padding:11px 0;flex-wrap:wrap;font:12px Consolas,monospace}
+.dev-travel-info strong{color:#c6ff9a}.dev-travel-info span{color:#adc19d}
+.dev-travel-help{font:12px/1.55 Arial,sans-serif;color:#c1cfba;margin:12px 0 15px}.dev-travel-help b{color:#e7f6b4}
+.dev-travel-zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.dev-travel-zone{min-height:60px;padding:9px 11px;border:1px solid #678b54;background:#173022;color:#c9dabc;font:700 12px/1.4 Consolas,monospace;text-align:left;cursor:pointer}
+.dev-travel-zone.selected{border:2px solid #d6ff9a;background:#315a37;color:#fff}.dev-travel-zone:hover{filter:brightness(1.2)}
+.dev-travel-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dev-travel-point{display:flex;align-items:center;gap:13px;padding:13px;border:1px solid #506a43;background:#101f17;color:#dfefcc;text-align:left;cursor:pointer;min-height:74px}
+.dev-travel-point:hover,.dev-travel-point:focus-visible{background:#24402a;border-color:#b8f378;outline:none}
+.dev-travel-point>span:nth-child(2){display:flex;flex-direction:column;gap:6px}.dev-travel-point strong{font-size:13px}.dev-travel-point small{font:11px/1.3 Arial,sans-serif;color:#9bac91}
+.dev-travel-symbol{font:bold 22px Consolas,monospace;color:#a8ed7f;border:1px solid #57764c;min-width:42px;height:42px;display:grid;place-items:center}
+.dev-travel-boss{grid-column:1/-1;background:#302126;border-color:#b88483}.dev-travel-boss .dev-travel-symbol{color:#ffc4b0;border-color:#b88483}.dev-travel-boss:hover{background:#4c2935;border-color:#e5bd9e}
+.dev-travel-footer{margin-top:14px;border-top:1px solid #577350;padding-top:12px}.dev-travel-warning{font:11px/1.5 Consolas,monospace;color:#f1cc8f;margin-bottom:13px}
+.dev-travel-actions{justify-content:flex-end;flex-wrap:wrap}
+.dev-travel-actions button{background:#254a30;border:1px solid #84b86a;color:#e2f7d9;padding:10px 13px;cursor:pointer;font:700 12px Consolas,monospace}
+.dev-travel-actions button:disabled{opacity:.38;cursor:not-allowed}.dev-travel-actions button:hover:not(:disabled){background:#3c6340}
+#devTravelBadge{position:fixed;z-index:20;right:12px;bottom:12px;padding:8px 12px;background:#202817;border:1px solid #d4c478;color:#e9e0a0;font:bold 11px Consolas,monospace;pointer-events:none}
+@media(max-width:620px){.dev-travel-window{padding:14px}.dev-travel-header h2{font-size:20px}.dev-travel-zones{grid-template-columns:1fr}.dev-travel-zone{min-height:42px}.dev-travel-points{grid-template-columns:1fr}.dev-travel-boss{grid-column:auto}.dev-travel-point{min-height:59px}}
 /* CAMPAIGN_STYLE_END */
 /* MAIN_MENU_STYLE_START */
 .main-menu{position:fixed;inset:0;z-index:100;background:#092c15;color:#edffd7;overflow:hidden;font-family:'Trebuchet MS',Arial,sans-serif}#mainMenu[hidden],#gameMenuButton[hidden],.menu-modal[hidden]{display:none}
@@ -1443,18 +1513,18 @@ body.main-menu-active #hud,body.main-menu-active #campaignStatus,body.main-menu-
  'use strict';
  const KEY='ben10.omnitrix-fragmentado.saves.v1',PROGRESSION='ben10.demo.progression.v11',UNLOCKS='ben10.campaign.v37.unlocks';
  const copy=x=>JSON.parse(JSON.stringify(x)),number=(v,fallback=0,max=1e9)=>Number.isFinite(v)?Math.max(0,Math.min(max,v)):fallback;
- function normalizeAdventure(a){a=a&&typeof a==='object'?a:{};return {version:1,story:['eternals','circus','hub'].includes(a.story)?a.story:'eternals',mode:['circus','entrance','mirror'].includes(a.mode)?a.mode:'circus',eternalsCleared:a.eternalsCleared===true,circusVisited:a.circusVisited===true,circusRouteCleared:a.circusRouteCleared===true,zombozoDefeated:a.zombozoDefeated===true,mirrorIndex:a.mirrorIndex===1?1:0,mirrorCheckpoint:a.mirrorCheckpoint===1?1:0}}
+ function normalizeAdventure(a){a=a&&typeof a==='object'?a:{};return {version:1,story:['eternals','circus','desert','hub'].includes(a.story)?a.story:'eternals',mode:['circus','entrance','mirror','desert'].includes(a.mode)?a.mode:'circus',eternalsCleared:a.eternalsCleared===true,circusVisited:a.circusVisited===true,circusRouteCleared:a.circusRouteCleared===true,zombozoDefeated:a.zombozoDefeated===true,alphaDefeated:a.alphaDefeated===true,desertVisited:a.desertVisited===true,mirrorIndex:a.mirrorIndex===1?1:0,mirrorCheckpoint:a.mirrorCheckpoint===1?1:0}}
  function normalize(record){
   if(!record||typeof record!=='object'||Array.isArray(record))return null;
   const progression=record.progression&&typeof record.progression==='object'?copy(record.progression):null;
   if(progression){progression.level=Math.max(1,Math.floor(number(progression.level,1,1000)));progression.xp=number(progression.xp);progression.totalXP=number(progression.totalXP)}
-  const p=record.checkpoint;const checkpoint=p&&typeof p==='object'?{phase:Math.floor(number(p.phase,0,2)),cleared:Math.floor(number(p.cleared,0,6)),x:number(p.x),y:number(p.y),kind:['travel','encounter','boss','victory','mirror','selection','zombozo','zombozo-reward','zombozo-victory'].includes(p.kind)?p.kind:'travel',introSeen:!!p.introSeen,kills:Math.floor(number(p.kills))}:null;
-  return {createdAt:number(record.createdAt,Date.now(),1e14),updatedAt:number(record.updatedAt,Date.now(),1e14),playSeconds:number(record.playSeconds,0,1e9),progression,unlocks:{version:1,diamondhead:record.unlocks?.diamondhead===true,ghostfreak:record.unlocks?.ghostfreak===true},checkpoint,adventure:record.adventure?normalizeAdventure(record.adventure):null,imported:!!record.imported};
+  const p=record.checkpoint;const checkpoint=p&&typeof p==='object'?{phase:Math.floor(number(p.phase,0,2)),cleared:Math.floor(number(p.cleared,0,6)),x:number(p.x),y:number(p.y),kind:['travel','encounter','boss','victory','mirror','selection','zombozo','zombozo-reward','zombozo-victory','alpha','alpha-reward','alpha-victory'].includes(p.kind)?p.kind:'travel',introSeen:!!p.introSeen,kills:Math.floor(number(p.kills))}:null;
+  return {createdAt:number(record.createdAt,Date.now(),1e14),updatedAt:number(record.updatedAt,Date.now(),1e14),playSeconds:number(record.playSeconds,0,1e9),progression,unlocks:{version:1,diamondhead:record.unlocks?.diamondhead===true,ghostfreak:record.unlocks?.ghostfreak===true,blitzwolfer:record.unlocks?.blitzwolfer===true},checkpoint,adventure:record.adventure?normalizeAdventure(record.adventure):null,imported:!!record.imported};
  }
  class Bank{
   constructor(storage,{now=()=>Date.now()}={}){this.storage=storage;this.now=now;this.slots=[null,null,null];this.active=null;this.loading=false;this.readOnly=false;this.memoryOnly=false;this.error='';
    try{const raw=storage?.getItem(KEY);if(raw!==null&&raw!==undefined){const d=JSON.parse(raw);if(d?.version!==1||!Array.isArray(d.slots)||d.slots.length!==3)throw Error('Invalid save bank');this.slots=d.slots.map(r=>r===null?null:normalize(r));if(d.slots.some((r,i)=>r!==null&&!this.slots[i]))throw Error('Invalid save record');}
-    else{const progression=JSON.parse(storage?.getItem(PROGRESSION)||'null'),unlocks=JSON.parse(storage?.getItem(UNLOCKS)||'null');const meaningful=progression&&(number(progression.level,1)>1||number(progression.xp)>0||number(progression.adminPoints)>0||Object.values(progression.owned||{}).some(v=>Array.isArray(v)&&v.length));if(meaningful||unlocks?.diamondhead===true||unlocks?.ghostfreak===true){const at=now();this.slots[0]=normalize({createdAt:at,updatedAt:at,progression,unlocks,checkpoint:{phase:0,cleared:0,kind:'travel',introSeen:true},playSeconds:0,imported:true});this.persist(this.slots)}}
+    else{const progression=JSON.parse(storage?.getItem(PROGRESSION)||'null'),unlocks=JSON.parse(storage?.getItem(UNLOCKS)||'null');const meaningful=progression&&(number(progression.level,1)>1||number(progression.xp)>0||number(progression.adminPoints)>0||Object.values(progression.owned||{}).some(v=>Array.isArray(v)&&v.length));if(meaningful||unlocks?.blitzwolfer===true||unlocks?.diamondhead===true||unlocks?.ghostfreak===true){const at=now();this.slots[0]=normalize({createdAt:at,updatedAt:at,progression,unlocks,checkpoint:{phase:0,cleared:0,kind:'travel',introSeen:true},playSeconds:0,imported:true});this.persist(this.slots)}}
    }catch{this.readOnly=true;this.error='No se pudo leer el guardado. Esta sesión no modificará esos datos.'}
   }
   latest(){if(this.memoryOnly||this.readOnly)return copy(this.slots);try{const d=JSON.parse(this.storage?.getItem(KEY)||'null');if(d?.version===1&&Array.isArray(d.slots)&&d.slots.length===3)return d.slots.map(normalize)}catch{}return copy(this.slots)}
@@ -1733,11 +1803,11 @@ window.BEN10_AUDIO_SAMPLES={"step0":"T2dnUwACAAAAAAAAAACMqdRnAAAAAEgU08IBHgF2b3J
  function drawBackground(time){background.draw(time)}
  function resize(){const d=Math.min(devicePixelRatio||1,1.5);ui.backdrop.width=Math.round(innerWidth*d);ui.backdrop.height=Math.round(innerHeight*d);drawBackground(clock)}
  function animate(now){const dt=last?Math.min(.07,(now-last)/1000):0;last=now;if(!document.hidden&&state.screen==='home'&&!reduced)clock+=dt;if(!document.hidden&&state.screen==='home'&&(!reduced||!state.lastPaint)&&(now-(state.lastPaint||0)>32||!state.lastPaint)){drawBackground(clock);drawLogo(clock);state.lastPaint=now;}requestAnimationFrame(animate)}
- function slotLabel(r){if(!r)return 'Nueva partida';if(r.adventure?.story==='hub')return 'Elige tu próximo rival';if(r.adventure?.story==='circus')return r.adventure.mode==='mirror'?'Zombozo · Ruta Cristal '+(r.adventure.mirrorIndex+1):r.adventure.mode==='entrance'?'La entrada del circo':'Zombozo · Acto '+((r.checkpoint?.phase||0)+1);if(r.checkpoint?.kind==='victory')return 'Rey Eterno derrotado';return ['Las calles','Castillo Eterno','Laboratorio oculto'][r.checkpoint?.phase||0]}
+ function slotLabel(r){if(!r)return 'Nueva partida';if(r.adventure?.story==='hub')return 'Elige tu próximo rival';if(r.adventure?.story==='desert')return r.checkpoint?.kind==='alpha-victory'?'Alfa derrotado · ADN recuperado':['Pueblo fronterizo','Mar de Dunas','Cueva del Alfa'][r.checkpoint?.phase||0];if(r.adventure?.story==='circus')return r.adventure.mode==='mirror'?'Zombozo · Ruta Cristal '+(r.adventure.mirrorIndex+1):r.adventure.mode==='entrance'?'La entrada del circo':'Zombozo · Acto '+((r.checkpoint?.phase||0)+1);if(r.checkpoint?.kind==='victory')return 'Rey Eterno derrotado';return ['Las calles','Castillo Eterno','Laboratorio oculto'][r.checkpoint?.phase||0]}
  function renderSlots(){ui.slots.replaceChildren();const records=bank.snapshot();records.forEach((record,index)=>{
   const card=document.createElement('article');card.className='save-card'+(record?'':' empty');const button=document.createElement('button');button.type='button';button.dataset.saveSlot=index;button.disabled=!state.ready;button.setAttribute('aria-label','Espacio '+(index+1)+': '+slotLabel(record));
   const number=document.createElement('span');number.className='save-number';number.textContent='0'+(index+1);button.append(number);const body=document.createElement('span');body.className='save-body';
-  const small=document.createElement('small');small.textContent=record?'CONTINUAR PARTIDA':'ESPACIO DISPONIBLE';const name=document.createElement('strong');name.textContent=slotLabel(record);const details=document.createElement('span');details.textContent=record?'Nivel '+(record.progression?.level||1)+' · '+(2+Number(record.unlocks.diamondhead)+Number(record.unlocks.ghostfreak))+' ADN recuperados':'Comienza una nueva aventura';body.append(small,name,details);
+  const small=document.createElement('small');small.textContent=record?'CONTINUAR PARTIDA':'ESPACIO DISPONIBLE';const name=document.createElement('strong');name.textContent=slotLabel(record);const details=document.createElement('span');details.textContent=record?'Nivel '+(record.progression?.level||1)+' · '+(2+Number(record.unlocks.diamondhead)+Number(record.unlocks.ghostfreak)+Number(!!record.unlocks.blitzwolfer))+' ADN recuperados':'Comienza una nueva aventura';body.append(small,name,details);
   if(record){const meta=document.createElement('span');meta.className='save-meta';const p=record.checkpoint;meta.textContent=(p?.kind==='zombozo'?'Zombozo · Combate':p?.kind==='zombozo-reward'?'ADN pendiente de recoger':p?.kind==='zombozo-victory'?'Zombozo derrotado':p?.kind==='boss'?'Jefe final':p?.kind==='victory'?'El Rey ha caído':p?.kind==='encounter'?'Punto de control · combate':'Punto de control '+((p?.cleared||0)+1))+' · '+Math.floor(record.playSeconds/60)+' min';body.append(meta)}button.append(body);button.addEventListener('focus',()=>state.selected=index);button.addEventListener('click',()=>choose(index));card.append(button);
   if(record){const del=document.createElement('button');del.type='button';del.className='save-delete';del.textContent='BORRAR';del.setAttribute('aria-label','Borrar espacio '+(index+1));del.addEventListener('click',()=>confirmDelete(index));card.append(del)}ui.slots.append(card);
  });ui.notice.textContent=bank.error;ui.load.textContent=state.ready?'Selecciona un espacio para entrar.':'Preparando el Omnitrix…'}
@@ -1960,10 +2030,10 @@ window.BEN10_AUDIO_SAMPLES={"step0":"T2dnUwACAAAAAAAAAACMqdRnAAAAAEgU08IBHgF2b3J
  'use strict';
  const KEY='ben10.campaign.v37.unlocks';
  class Unlocks{
-  constructor(storage){this.storage=storage;this.diamondhead=false;this.ghostfreak=false;try{const saved=JSON.parse(storage?.getItem(KEY)||'null');this.diamondhead=saved?.version===1&&saved.diamondhead===true;this.ghostfreak=saved?.version===1&&saved.ghostfreak===true}catch{}}
-  has(id){return id==='four-arms'||id==='heatblast'||id==='diamondhead'&&this.diamondhead||id==='ghostfreak'&&this.ghostfreak}
-  unlockDiamondhead(){const fresh=!this.diamondhead;this.diamondhead=true;try{this.storage?.setItem(KEY,JSON.stringify({version:1,diamondhead:true,ghostfreak:this.ghostfreak}))}catch{}return fresh}
-  unlockGhostfreak(){const fresh=!this.ghostfreak;this.ghostfreak=true;try{this.storage?.setItem(KEY,JSON.stringify({version:1,diamondhead:this.diamondhead,ghostfreak:true}))}catch{}return fresh}
+  constructor(storage){this.storage=storage;this.diamondhead=false;this.ghostfreak=false;this.blitzwolfer=false;try{const saved=JSON.parse(storage?.getItem(KEY)||'null');this.diamondhead=saved?.version===1&&saved.diamondhead===true;this.blitzwolfer=saved?.version===1&&saved.blitzwolfer===true;this.ghostfreak=saved?.version===1&&saved.ghostfreak===true}catch{}}
+  has(id){return id==='blitzwolfer'&&this.blitzwolfer||id==='four-arms'||id==='heatblast'||id==='diamondhead'&&this.diamondhead||id==='ghostfreak'&&this.ghostfreak}
+  unlockDiamondhead(){const fresh=!this.diamondhead;this.diamondhead=true;try{this.storage?.setItem(KEY,JSON.stringify({version:1,blitzwolfer:this.blitzwolfer,diamondhead:true,ghostfreak:this.ghostfreak}))}catch{}return fresh}
+  unlockGhostfreak(){const fresh=!this.ghostfreak;this.ghostfreak=true;try{this.storage?.setItem(KEY,JSON.stringify({version:1,blitzwolfer:this.blitzwolfer,diamondhead:this.diamondhead,ghostfreak:true}))}catch{}return fresh}
  }
  return {KEY,Unlocks};
 });
@@ -3066,7 +3136,7 @@ function campaignMovePlayer(x,y){
  const hit=dummyList.find(d=>d.alive&&!d.intangible&&d.spawnLeft<=0&&d!==ghostAction.grab?.target&&((next.x-d.x)/((d.radius||16)+radius))**2+((next.y-d.y)/((d.radius||16)*.4+radius*.4))**2<1);
  if(!hit){player.x=next.x;player.y=next.y;}else{const slide=campaign.move(before,0,y-before.y,radius,props);player.y=slide.y;}
 }
-function campaignCanEnter(){return assetsReady&&!comicOpen&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen&&player.mode==='idle'&&!evolutionCasting()&&speedAction.phase==='idle'&&cannonAction.phase==='idle'&&ghostAction.phase==='idle'&&stats.health>0;}
+function campaignCanEnter(){return !window.BlitzDesert?.rewardOpen&&assetsReady&&!comicOpen&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen&&player.mode==='idle'&&!evolutionCasting()&&speedAction.phase==='idle'&&cannonAction.phase==='idle'&&ghostAction.phase==='idle'&&stats.health>0;}
 function campaignResetEffects(){
  healthPickups.clear();
  evolutionCancelSkill();cancelSpeedAbility();cancelCannonAbility();cancelGhostAbility();cancelStinkAction(true);cancelWildAction(true);cancelWolfAction(true);cancelUpgradeAction(true);
@@ -5036,14 +5106,31 @@ const adventureTreeBase=toggleProgressionPanel;toggleProgressionPanel=function(f
 const adventureSelectBase=selectSlot;selectSlot=function(i){if(adventure.mode==='mirror'||adventure.hubOpen)return;return adventureSelectBase(i)};
 document.getElementById('chooseZombozo').addEventListener('click',adventureChooseZombozo);
 document.getElementById('villainSaveExit').addEventListener('click',()=>{gameSaveCurrent();gameSaveExit();document.getElementById('villainHub').hidden=true;document.body.classList.remove('villain-select')});
-document.addEventListener('keydown',e=>{if(Ben10MainMenu.state.screen!=='game')return;if(adventure.hubOpen){const buttons=[document.getElementById('chooseZombozo'),document.getElementById('villainSaveExit')];if(e.key==='Tab'){const i=buttons.indexOf(document.activeElement);buttons[(i+(e.shiftKey?1:1))%2].focus();e.preventDefault()}if(!['Enter',' ','Tab'].includes(e.key))e.preventDefault();e.stopImmediatePropagation();return}if(adventure.mode==='mirror'){const k=e.key.toLowerCase();if(k==='p')return;if(['a','d','w',' ','arrowleft','arrowright','arrowup'].includes(k)){keys.add(k);e.preventDefault()}e.stopImmediatePropagation();return}if(e.key==='Enter'&&campaignExitReady&&!e.repeat&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen){e.preventDefault();e.stopImmediatePropagation();campaignEnter()}},{capture:true});
+document.addEventListener('keydown',e=>{if(Ben10MainMenu.state.screen!=='game')return;if(adventure.hubOpen){const buttons=[...document.querySelectorAll('#villainHub button:not(:disabled)')];if(e.key==='Tab'){const i=buttons.indexOf(document.activeElement);buttons[(i+buttons.length+(e.shiftKey?-1:1))%buttons.length].focus();e.preventDefault()}if(!['Enter',' ','Tab'].includes(e.key))e.preventDefault();e.stopImmediatePropagation();return}if(adventure.mode==='mirror'){const k=e.key.toLowerCase();if(k==='p')return;if(['a','d','w',' ','arrowleft','arrowright','arrowup'].includes(k)){keys.add(k);e.preventDefault()}e.stopImmediatePropagation();return}if(e.key==='Enter'&&!window.BlitzDesert?.rewardOpen&&campaignExitReady&&!e.repeat&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen){e.preventDefault();e.stopImmediatePropagation();campaignEnter()}},{capture:true});
 // ADVENTURE_GAME_END
 // MAIN_MENU_GAME_START
 let gamePlaySeconds=0,gameSaveClock=0;
+function gameCheckpointKind(){
+ if(adventure.hubOpen)return 'selection';
+ if(adventure.mode==='mirror')return 'mirror';
+ if(adventure.story==='desert'){
+  if(window.BlitzDesert?.bossAlive)return 'alpha';
+  if(window.BlitzDesert?.rewardReady)return 'alpha-reward';
+  if(campaign.phaseIndex===2&&encounters.complete&&adventure.alphaDefeated)return 'alpha-victory';
+ }else if(adventure.story==='circus'){
+  if(zombozoEncounter.rewardGranted)return 'zombozo-victory';
+  if(zombozoEncounter.rewardReady)return 'zombozo-reward';
+  if(zombozoEncounter.boss)return 'zombozo';
+ }else{
+  if(kingEncounter.rewardGranted)return 'victory';
+  if(kingEncounter.boss)return 'boss';
+ }
+ return encounters.current?'encounter':'travel';
+}
 function gameSaveCurrent(notify=false){
  if(Ben10SaveBank.active===null||Ben10SaveBank.loading)return false;
- const boss=kingEncounter.boss,kind=adventure.hubOpen?'selection':adventure.mode==='mirror'?'mirror':adventure.story==='circus'&&zombozoEncounter.rewardGranted?'zombozo-victory':adventure.story==='circus'&&zombozoEncounter.rewardReady?'zombozo-reward':adventure.story==='circus'&&zombozoEncounter.boss?'zombozo':kingEncounter.rewardGranted?'victory':boss&&!kingEncounter.rewardGranted?'boss':encounters.current?'encounter':'travel';
- const saved=Ben10SaveBank.commit({playSeconds:gamePlaySeconds,progression:{version:33,owned:progression.owned,level:stats.level,xp:stats.xp,totalXP:stats.totalXP,adminPoints:progression.adminPoints,legacyCredit:progression.legacyCredit,migrated:progression.migrated},unlocks:{version:1,diamondhead:campaignUnlocks.diamondhead,ghostfreak:campaignUnlocks.ghostfreak},adventure:adventureSnapshot(),checkpoint:{phase:campaign.phaseIndex,cleared:encounters.cleared,x:player.x,y:player.y,kind,introSeen:!comicOpen,kills:state.kills}});
+ const kind=gameCheckpointKind();
+ const saved=Ben10SaveBank.commit({playSeconds:gamePlaySeconds,progression:{version:33,owned:progression.owned,level:stats.level,xp:stats.xp,totalXP:stats.totalXP,adminPoints:progression.adminPoints,legacyCredit:progression.legacyCredit,migrated:progression.migrated},unlocks:{version:1,diamondhead:campaignUnlocks.diamondhead,ghostfreak:campaignUnlocks.ghostfreak,blitzwolfer:!!campaignUnlocks.blitzwolfer},adventure:adventureSnapshot(),checkpoint:{phase:campaign.phaseIndex,cleared:encounters.cleared,x:player.x,y:player.y,kind,introSeen:!comicOpen,kills:state.kills}});
  if(notify)Ben10MainMenu.notify(saved?'PARTIDA GUARDADA · ESPACIO '+(Ben10SaveBank.active+1):Ben10SaveBank.error);
  return saved;
 }
@@ -5054,14 +5141,14 @@ function gameLoadSlot(index){
  try{
   keys.clear();pointer.active=false;toggleWheel(false);toggleProgressionPanel(false);toggleAdminPanel(false);campaignResetEffects();kingResetPhase();
   adventureRestore(record);stats.reset();Object.assign(progression,{selected:0,focused:'core',owned:{},adminPoints:0,legacyCredit:0,comboLog:[],abilityTimes:{},skill:null,casts:[],fields:[],fx:[],buffs:{},boostTime:0,migrated:false});
-  progression.zoom=1;campaignUnlocks.diamondhead=record.unlocks.diamondhead;campaignUnlocks.ghostfreak=record.unlocks.ghostfreak;evolutionLoad();
+  progression.zoom=1;campaignUnlocks.diamondhead=record.unlocks.diamondhead;campaignUnlocks.ghostfreak=record.unlocks.ghostfreak;campaignUnlocks.blitzwolfer=!!record.unlocks.blitzwolfer;evolutionLoad();
   const point=record.checkpoint;campaignSetPhase(Math.min(point?.phase||0,campaign.data.chapters.length-1));
   if(point){
    encounters.index=encounters.cleared=Math.min(point.cleared,encounters.plan.length);encounters.complete=encounters.index>=encounters.plan.length;encounters.current=null;encounters.pending=[];encounters.wave=0;encounters.between=0;
    let location=point.x||point.y?{x:point.x,y:point.y}:campaign.spawn(HUMAN.radius);
    if(point.kind==='encounter'&&!encounters.complete){const encounter=encounters.plan[encounters.index];location={x:Math.max(encounter.trigger,encounter.left+110),y:campaign.offsetY+285*campaign.scale}}
-   if(point.kind==='boss'&&adventure.story!=='circus'&&campaign.phaseIndex===2){encounters.index=encounters.cleared=encounters.plan.length;encounters.complete=true;location=kingRetry()}
-   if(point.kind==='victory'&&adventure.story!=='circus'&&campaign.phaseIndex===2){kingEncounter.completed=true;kingEncounter.rewardGranted=true;kingEncounter.boss=null;campaign.arena=null}
+   if(point.kind==='boss'&&adventure.story==='eternals'&&campaign.phaseIndex===2){encounters.index=encounters.cleared=encounters.plan.length;encounters.complete=true;location=kingRetry()}
+   if(point.kind==='victory'&&adventure.story==='eternals'&&campaign.phaseIndex===2){kingEncounter.completed=true;kingEncounter.rewardGranted=true;kingEncounter.boss=null;campaign.arena=null}
    const at=campaign.clampPoint(location,HUMAN.radius,props)||campaign.spawn(HUMAN.radius);player.x=at.x;player.y=at.y;
   }
   Object.assign(player,{selectedAlien:-1,pendingForm:null,mode:'idle',modeTime:0,modeDur:0,dir:'right',actionDir:'right',faceX:1,faceY:0,actionX:1,actionY:0,moving:false});
@@ -5072,7 +5159,7 @@ function gameLoadSlot(index){
  }finally{Ben10SaveBank.loading=false}
  gameSaveCurrent();
 }
-function gameCanPause(){return !adventure.hubOpen&&!comicOpen&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen}
+function gameCanPause(){return !window.BlitzDesert?.rewardOpen&&!window.Ben10DevTravel?.isOpen&&!adventure.hubOpen&&!comicOpen&&!state.wheel&&!progressionPanelOpen&&!adminPanelOpen&&!kingRewardOpen&&!zombozoRewardOpen}
 function gamePause(){if(Ben10MainMenu.state.screen!=='game'||!gameCanPause())return;keys.clear();pointer.active=false;gameSaveCurrent();Ben10MainMenu.setScreen('pause')}
 function gameResume(){keys.clear();pointer.active=false;lastTime=performance.now();Ben10MainMenu.setScreen('game');game.focus({preventScroll:true})}
 function gameSaveExit(){gameSaveCurrent();Ben10SaveBank.active=null;keys.clear();pointer.active=false;Ben10MainMenu.setScreen('home')}
@@ -5082,6 +5169,660 @@ addEventListener('pagehide',()=>gameSaveCurrent());
 addEventListener('blur',()=>gameSaveCurrent());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)gameSaveCurrent()});
 // MAIN_MENU_GAME_END
+// DESERT_START
+/* BEN 10: Omnitrix Fragmentado · Mundo 3: Aullido del desierto
+ * Integración aditiva sobre V44: conserva combate, Omnitrix, menú y ranuras.
+ * Los dibujos proceden de las hojas entregadas por el autor.
+ */
+(()=>{
+'use strict';
+if(!window.Ben10Campaign||!window.Ben10Eternals||typeof adventure==='undefined'||typeof enemyBattle==='undefined'){
+ console.error('[Mundo del Alfa] Requiere la demo V44 previamente cargada.');return;
+}
+const ROOT='BLITZWOLFER_V46_INSTALLABLE/desierto-blitz/';
+const paths={
+ town:['town-1','town-2','town-3','town-4'],
+ desert:['desert-1','desert-2','desert-3'],
+ cave:['cave-1','cave-2','cave-3']
+};
+const images=new Map();
+function load(file){if(!images.has(file)){const im=new Image();im.decoding='async';im.src=ROOT+'assets/'+file+'.webp';images.set(file,im)}return images.get(file)}
+// Carga diferida: no decodificar 30 hojas grandes en el menú de inicio.
+load('portrait');
+function prefetchZone(i){for(const name of mapLists[i]||[])load(name);if(i===1)load('worm');if(i===2){for(let n=0;n<6;n++)load('alpha-'+n)}}
+const zoneNames=['PUEBLO FRONTERIZO','MAR DE DUNAS','CUEVA DEL ALFA'];
+const mapLists=[paths.town,paths.desert,paths.cave];
+const areaWidth=1080,oneHeight=360;
+const zones=['town','desert','cave'];
+function buildWorld(){
+ let beginning=0,index=0;
+ const chapters=[],rooms=[],props={};
+ zones.forEach((zone,p)=>{
+   const maps=paths[zone],id=zone,chapterX=beginning;
+   chapters.push({id,name:zoneNames[p],subtitle:'El rastro del Blitzwolfer Alfa',x:beginning,end:beginning+maps.length*areaWidth,entry:p===0?'Salir del pueblo':p===1?'Entrar a la cueva':'Volver al selector',segments:[],color:['#e6ad70','#d9ad64','#af9ddf'][p]});
+   props[id]={static:[],animations:[]};
+   // El director existente de la V44 usa habitaciones 0,2,4...11 / 0...9 / 0...5.
+   // Se conserva su contrato para que cada zona tenga oleadas y puertas funcionales.
+   const counts=[12,10,6],labels=[['Plaza del pueblo','Calles de arena','Último comercio','Salida hacia las dunas'],['Primeras dunas','Arco de piedra','Sendero de la cueva'],['Galería olvidada','Grietas del Alfa','La guarida del Alfa']];
+   const count=counts[p],slice=maps.length*areaWidth/count;
+   for(let i=0;i<count;i++)rooms.push({index:index++,chapter:id,name:labels[p][Math.min(labels[p].length-1,Math.floor(i/count*labels[p].length))],x:chapterX+i*slice,width:slice,floorY:230,walkTop:234,walkBottom:342,elevation:0,props:[],ambient:[]});
+   beginning+=maps.length*areaWidth+128;
+ });
+ return {story:'desert',version:47,height:360,width:beginning-128,sceneWidth:640,connectorWidth:0,chapters,rooms,props};
+}
+const level=buildWorld();
+const wolf={boss:null,rewardReady:false,rewardVisible:false,stun:0};
+const worms=[];let wormClock=5.3,desertTime=0;
+const selectors={};
+const messages=[
+ ['SEÑAL INTERCEPTADA · VILGAX','«Rastreen al Alfa hasta la cueva. Que no escape».'],
+ ['BEN · MAR DE DUNAS','¡Estas marcas son de garras! Los robots que volvieron siguen luchando.'],
+ ['TRANSMISIÓN DAÑADA · UNIDAD 09','«Blindaje roto. Objetivo acorralado. Repito, el Alfa sigue…»']
+];
+let signalTime=0;
+function signal(title,text){
+ selectors.signal.querySelector('strong').textContent=title;
+ selectors.signal.querySelector('span').textContent=text;
+ selectors.signal.hidden=false;
+ signalTime=5;
+}
+function clearOverlays(){
+ wolf.stun=0;
+ wolf.rewardVisible=false;
+ signalTime=0;
+ selectors.signal.hidden=selectors.reward.hidden=selectors.stun.hidden=selectors.hud.hidden=true;
+}
+
+function ensureUI(){
+ if(document.getElementById('desertBossHUD'))return;
+ const div=document.createElement('div');div.innerHTML=`
+ <aside id="desertSignal" role="status" hidden><strong></strong><span></span></aside>
+ <div id="desertBossHUD" hidden role="status" aria-live="polite"><div class="desert-boss-head"><span>GUARDIÁN DE LA CUEVA</span><strong>BLITZWOLFER ALFA</strong><em id="desertBossPhase">FASE 1 / 3</em></div><div class="desert-boss-track"><i id="desertBossLife"></i></div><small id="desertBossNotice">Rodea y embiste</small></div>
+ <div id="desertStun" hidden>¡ATURDIDO POR EL AULLIDO!</div>
+ <div id="desertReward" hidden role="dialog" aria-modal="true" aria-labelledby="desertRewardTitle"><div class="desert-reward-shell"><img src="${ROOT}assets/portrait.webp" alt="Blitzwolfer Alfa"><div><span>OMNITRIX · ADN RECUPERADO</span><h2 id="desertRewardTitle">¡BLITZWOLFER DESBLOQUEADO!</h2><p>El Alfa ha caído. Su ADN ha sido escaneado y añadido al Omnitrix.</p><button id="desertTryWolf" type="button">Probar a Blitzwolfer</button><button id="desertReturnHub" type="button">Elegir siguiente rival</button></div></div></div>`;
+ document.body.append(...Array.from(div.children));
+ selectors.signal=document.getElementById('desertSignal');
+ selectors.hud=document.getElementById('desertBossHUD');selectors.phase=document.getElementById('desertBossPhase');selectors.life=document.getElementById('desertBossLife');selectors.notice=document.getElementById('desertBossNotice');selectors.stun=document.getElementById('desertStun');selectors.reward=document.getElementById('desertReward');
+ document.getElementById('desertReturnHub').addEventListener('click',()=>closeReward(false));
+ document.getElementById('desertTryWolf').addEventListener('click',()=>closeReward(true));
+ const grid=document.querySelector('#villainHub .villain-grid');if(!grid)return;
+ const button=document.createElement('button');button.id='chooseDesert';button.type='button';button.className='villain-card desert-villain-card';
+ button.innerHTML=`<img src="${ROOT}assets/portrait.webp" alt="Blitzwolfer Alfa, guardián de la cueva"><span>EL DESIERTO DEL AULLIDO</span><strong>BLITZWOLFER ALFA</strong><small id="desertRouteState">Pueblo · Dunas · Cueva</small><b>ENTRAR AL NIVEL →</b>`;
+ const placeholder=grid.querySelector('.villain-future');grid.insertBefore(button,placeholder);
+ button.addEventListener('click',desertChoose);
+ document.getElementById('desertRouteState').textContent=adventure.alphaDefeated?'ADN recuperado · Exploración libre':'Pueblo · Desierto · Cueva';
+}
+function isDesert(){return adventure.story==='desert'}
+function desertUseData(){
+ campaign.data=level;encounters.data=level;enemyBattle.circus=false;encounters.circus=false;encounters.entrance=false;
+ document.body.classList.remove('circus-active');document.body.classList.add('desert-active');
+}
+const previousUseData=adventureUseData;
+adventureUseData=function(){if(isDesert())desertUseData();else{document.body.classList.remove('desert-active');previousUseData()}};
+const previousSnapshot=adventureSnapshot;
+adventureSnapshot=function(){return {...previousSnapshot(),alphaDefeated:!!adventure.alphaDefeated,desertVisited:!!adventure.desertVisited}};
+const previousRestore=adventureRestore;
+adventureRestore=function(record){clearOverlays();previousRestore(record);adventure.alphaDefeated=!!record.adventure?.alphaDefeated;adventure.desertVisited=!!record.adventure?.desertVisited;wolf.rewardReady=false;wolf.boss=null;wormClock=5.3;worms.length=0;ensureUI();if(document.getElementById('desertRouteState'))document.getElementById('desertRouteState').textContent=adventure.alphaDefeated?'ADN recuperado · Exploración libre':'Pueblo · Desierto · Cueva'};
+
+function desertChoose(){
+ if(!adventure.eternalsCleared&&!kingEncounter.rewardGranted)return false;
+ adventureHideHub();returnToBen();adventure.story='desert';adventure.mode='desert';adventure.desertVisited=true;
+ wolf.boss=null;wolf.rewardReady=false;wormClock=4.5;worms.length=0;
+ desertUseData();campaignSetPhase(0);signal(...messages[0]);
+ enemyBanner('EL DESIERTO DEL AULLIDO','SIGUE EL RASTRO HACIA LA GUARIDA DEL ALFA',3,'signal');gameSaveCurrent();return true;
+}
+const previousSetPhase=campaignSetPhase;
+campaignSetPhase=function(i,initial){
+ if(isDesert()){wolf.boss=null;wolf.rewardReady=false;wolf.stun=0;worms.length=0;wormClock=4.3;}
+ clearOverlays();
+ const res=previousSetPhase(i,initial);
+ if(isDesert()){prefetchZone(i);
+
+  campaign.exit={x:campaign.width-(i===2?108:145)*campaign.scale,y:campaign.offsetY+285*campaign.scale,range:100*campaign.scale};
+  campaign.walkEnd=campaign.width-20*campaign.scale;
+  // Conservar índices y oleadas de las partidas, limitando el fuego cruzado.
+  for(const encounter of encounters.plan){
+   for(const wave of encounter.waves){
+    const cap=i===0?3:4;
+    if(wave.length>cap)wave.splice(cap-1,wave.length-cap);
+    if(i===2&&wave[0]?.role==='champion')wave[0]={role:'melee',tier:'crystal'};
+    // Máximo un reparador por grupo.
+    let support=false;
+    for(const unit of wave)if(unit.role==='support'){
+     if(support)unit.role='melee';
+     support=true;
+    }
+   }
+  }
+  campaignUpdateUI();
+ }
+ return res;
+};
+const previousEnter=campaignEnter;
+campaignEnter=function(){
+ if(!isDesert())return previousEnter();
+ if(adventure.hubOpen||!campaignExitReady||!campaignCanEnter())return false;
+ if(campaign.phaseIndex<2){const next=campaign.phaseIndex+1;campaignSetPhase(next);signal(...messages[next]);enemyBanner(next===1?'MAR DE DUNAS':'LA CUEVA DEL ALFA',next===1?'LOS GUSANOS PERCIBEN CADA PASO':'ALGO SE MUEVE EN LA OSCURIDAD',2.7,'signal');gameSaveCurrent();return true}
+ if(!adventure.alphaDefeated)return false;
+ adventureShowHub();return true;
+};
+const previousKingTick=kingGameTick;
+kingGameTick=function(dt){if(isDesert())return;return previousKingTick(dt)};
+const previousKingExit=kingCanExit;
+kingCanExit=function(){if(isDesert())return campaign.phaseIndex!==2||!!adventure.alphaDefeated;return previousKingExit()};
+const previousBackground=campaignArt.background.bind(campaignArt);
+campaignArt.background=function(c,l,view){
+ if(!isDesert())return previousBackground(c,l,view);
+ const list=mapLists[l.phaseIndex],span=areaWidth*l.scale;
+ c.save();c.fillStyle=['#e1ad6f','#ce975c','#3d344f'][l.phaseIndex];c.fillRect(0,l.offsetY,l.width,oneHeight*l.scale);
+ for(let k=0;k<list.length;k++){
+  const x=k*span,im=load(list[k]);if(view&&((x+span<view.left-180)||(x>view.right+180)))continue;
+  if(im.complete&&im.naturalWidth){c.imageSmoothingEnabled=true;c.drawImage(im,x,l.offsetY,span+2,oneHeight*l.scale);}
+ }
+ c.restore();
+};
+const previousAmbient=campaignArt.ambient.bind(campaignArt);
+campaignArt.ambient=function(c,l,time,view){
+ if(!isDesert())return previousAmbient(c,l,time,view);
+ if(l.phaseIndex===1){c.save();c.fillStyle='#edc17d';for(let n=0;n<18;n++){const sx=((n*191+time*18*(n%2?1:-1))%(l.width+100)+l.width+100)%(l.width+100);const sy=l.offsetY+(235+n%9*11)*l.scale;c.globalAlpha=.12+.10*Math.sin(time*2+n);c.fillRect(sx,sy,6+n%4*4,1)}c.restore()}
+};
+const oldSpawn=enemyBattle.spawn.bind(enemyBattle);
+enemyBattle.spawn=function(role,tier,point,progress,boss){
+ const e=oldSpawn(role,tier,point,progress,boss);
+ if(e&&isDesert()){
+  e.robot=true;e.robotType=role==='ranged'?'ranged':role==='support'||role==='defender'||role==='champion'?'hybrid':'melee';
+  e.robotTier=role==='champion'?(campaign.phaseIndex===0?'elite':'crystal'):tier==='crystal'?'crystal':tier==='elite'?'elite':'recruit';e.name='Unidad de Vilgax';
+  // Los modelos más antiguos son más grandes y tienen mayores reservas.
+  e.bodyHeight=e.robotTier==='recruit'?83:e.robotTier==='elite'?107:131;
+  e.robotFireClock=1.5+e.id%4*.3;
+  if(role==='champion'){
+   e.robotType='hybrid';e.bodyHeight=150;
+   e.health=e.maxHealth=campaign.phaseIndex===0?330:480;
+  }
+  e.spriteId='robot'; // El renderizador común dibuja el rayo en vez de una flecha.
+  e.damage=Math.max(1,Math.round(e.damage*.85));
+ }
+ return e;
+};
+const oldDamage=enemyBattle.damage.bind(enemyBattle);
+enemyBattle.damage=function(e,amount,opts){if(e?.alpha)return damageAlpha(e,amount,opts);return oldDamage(e,amount,opts)};
+const oldTickEnemy=enemyBattle.tickEnemy.bind(enemyBattle);
+enemyBattle.tickEnemy=function(e,dt,playerRef,worldRef){
+ if(e.alpha)return tickAlpha(e,dt,playerRef,worldRef);
+ oldTickEnemy(e,dt,playerRef,worldRef);
+ if(!isDesert()||!e.robot||!e.alive||e.spawnLeft>0||e.role==='ranged'||worldRef.captured===e||e.skillHidden||e.skillLift>1)return;
+ if(e.robotType==='hybrid'&&e.robotFireClock!==undefined&&!e.support&&!e.stunTime){
+  e.robotFireClock-=dt;const dx=playerRef.x-e.x,dy=playerRef.y-e.y,d=Math.hypot(dx,dy*1.6);
+  if(e.robotFireClock<=0&&d>100&&d<305&&!e.attack){
+   const u=Math.hypot(dx,dy)||1;enemyBattle.projectiles.push({x:e.x,y:e.y-7,origin:{x:e.x,y:e.y},dx:dx/u,dy:dy/u,speed:350,life:1.3,damage:Math.round(e.damage*.8),owner:e,kind:'bolt'});
+   e.robotFireClock=e.robotTier==='crystal'?2.1:2.8;
+  }
+ }
+};
+const oldEnemyDraw=enemyDraw;
+enemyDraw=function(e,options){if(isDesert()&&e.alpha)return drawAlpha(ctx,e);if(isDesert()&&e.robot)return drawRobot(ctx,e);return oldEnemyDraw(e,options)};
+function drawSprite(c,img,frame,row,x,y,size,flip=false,cols=6,rows=6){
+ if(!img.complete||!img.naturalWidth)return;
+ const sw=img.naturalWidth/cols,sh=img.naturalHeight/rows;
+ c.save();c.translate(x,y);if(flip)c.scale(-1,1);c.imageSmoothingEnabled=true;
+ c.drawImage(img,((frame%cols)+cols)%cols*sw,Math.max(0,Math.min(rows-1,row))*sh,sw,sh,-size*.5,-size*.9,size,size);c.restore();
+}
+function drawRobot(c,e){
+ const ids={melee:0,ranged:3,hybrid:6},tiers={recruit:0,elite:1,crystal:2},img=load('robot-'+(ids[e.robotType]+tiers[e.robotTier]));
+ const size=(e.role==='champion'?190:e.robotTier==='recruit'?119:e.robotTier==='elite'?148:171)*campaign.scale/1.25;
+ c.save();c.fillStyle='#08060455';c.beginPath();c.ellipse(e.x,e.y,22*(size/140),6*(size/140),0,0,Math.PI*2);c.fill();
+ const phase=e.alive?(e.mode==='hurt'?3:e.mode==='attack'||e.mode==='secondary'?2:e.mode==='walk'?1:0):5;
+ const frame=Math.floor((e.animationTime||e.modeTime||0)*8)%6;
+ drawSprite(c,img,frame,phase,e.x,e.y,size,e.facing==='right');
+ if(e.hit>0){c.globalAlpha=Math.min(.38,e.hit);c.fillStyle='#ffc879';c.beginPath();c.arc(e.x,e.y-size*.55,14,0,Math.PI*2);c.fill()}
+ if(e.alive&&e.robotType==='hybrid'&&e.robotFireClock<=.5&&!e.attack&&!e.support){
+  c.fillStyle='#fff0bc';c.shadowColor='#ff6222';c.shadowBlur=9;c.beginPath();
+  c.arc(e.x,e.y-size*.55,5,0,Math.PI*2);c.fill();c.shadowBlur=0;
+ }
+ if(e.alive&&e.health<e.maxHealth&&e.kind!=='miniboss'){
+  const top=e.y-size*.9;
+  c.fillStyle='#120d12dd';c.fillRect(e.x-24,top,48,6);
+  c.fillStyle=e.robotTier==='crystal'?'#fb8662':'#ffd485';
+  c.fillRect(e.x-23,top+1,46*e.health/e.maxHealth,4);
+ }
+ if(e.robotTier==='crystal'){
+   // Deterioro visible en las placas de las unidades veteranas.
+   c.strokeStyle='rgba(236,188,137,.72)';c.lineWidth=2.6;c.beginPath();
+   c.moveTo(e.x-16,e.y-size*.61);c.lineTo(e.x+3,e.y-size*.47);
+   c.moveTo(e.x-4,e.y-size*.65);c.lineTo(e.x+13,e.y-size*.51);c.stroke();
+ }
+ c.restore();
+}
+function drawAlpha(c,e){
+ const state=e.alphaMotion||'idle',modes={idle:[0,0],circle:[3,0],windup:[4,1],dash:[4,2],howl:[5,1],pounce:[1,3],stagger:[2,1],down:[2,5]};
+ const [sheet,row]=modes[state]||modes.idle,img=load('alpha-'+sheet),size=230*campaign.scale/1.25;
+ c.save();c.fillStyle='#0008';c.beginPath();c.ellipse(e.x,e.y,57,12,0,0,Math.PI*2);c.fill();
+ drawSprite(c,img,Math.floor((e.animationTime||0)*9)%6,row,e.x,e.y,size,e.facing==='right');
+ if(e.alive&&state==='windup'){
+  // Marcar el área peligrosa antes del contacto, en coordenadas de suelo.
+  c.save();c.fillStyle='#ff95332b';c.strokeStyle='#ffdd8e';c.lineWidth=2;
+  const angle=Math.atan2(e.target.y-e.y,e.target.x-e.x);
+  c.beginPath();
+  if(e.action==='howl'){
+   c.moveTo(e.x,e.y);c.arc(e.x,e.y,285,angle-Math.acos(.55),angle+Math.acos(.55));c.closePath();
+  }else if(e.action==='pounce'){
+   c.ellipse(e.target.x,e.target.y,55,37,0,0,2*Math.PI);
+  }else{
+   const length=(e.phase===3?750:585)*.62;
+   c.translate(e.x,e.y);c.rotate(angle);
+   c.rect(0,-35,length,70);
+  }
+  c.fill();c.stroke();c.restore();
+ }
+ if(e.phase>=2&&e.alphaMotion==='howl'){for(let j=0;j<3;j++){const rad=35+((e.modeTime*180+j*68)%235);c.beginPath();c.arc(e.x,e.y-90,rad,.1*Math.PI,.9*Math.PI);c.lineWidth=3;c.strokeStyle=`rgba(205,178,255,${Math.max(0,.48-rad/560)})`;c.stroke()}}
+ if(e.phase===3){c.globalAlpha=.14;c.strokeStyle='#ff7d90';c.lineWidth=3;c.beginPath();c.ellipse(e.x,e.y-75,78+5*Math.sin(t*6),88,0,0,Math.PI*2);c.stroke()}
+ if(wolf.rewardReady)drawAlphaCrystal(c,e.x,e.y-65,timeVisual())
+ c.restore();
+}
+const oldEnemyEffects=enemyArt.effects.bind(enemyArt);
+enemyArt.effects=function(c,b,time){oldEnemyEffects(c,b,time);if(isDesert()){
+ if(wolf.boss&&!wolf.boss.alive&&wolf.rewardReady&&!enemyBattle.enemies.includes(wolf.boss))drawAlphaCrystal(c,wolf.boss.x,wolf.boss.y-65,time);
+ drawDesertEffects(c,time);
+}};
+function timeVisual(){return typeof t==='number'?t:performance.now()/1000}
+function drawAlphaCrystal(c,x,y,time){
+ c.save();c.translate(x,y);c.shadowColor='#a1fc4a';c.shadowBlur=18;c.fillStyle='#85f43c';
+ const size=20+2*Math.sin(time*5);
+ c.beginPath();c.moveTo(0,-size);c.lineTo(size*.7,0);c.lineTo(0,size);c.lineTo(-size*.7,0);c.closePath();c.fill();
+ c.strokeStyle='#e8ffab';c.lineWidth=2;c.beginPath();c.moveTo(-6,-9);c.bezierCurveTo(7,-7,-8,7,7,9);c.stroke();
+ c.restore();
+}
+function drawDesertEffects(c,time){
+ if(campaign.phaseIndex!==1)return;
+ const im=load('worm');c.save();
+ for(const w of worms){
+  const progress=w.age/w.total,frame=Math.min(23,Math.floor(progress*23)),row=Math.floor(frame/6),col=frame%6;
+  if(!w.hit){
+   c.fillStyle='rgba(126,36,13,.34)';c.strokeStyle='#ffe7a4';c.lineWidth=2;
+   c.beginPath();c.ellipse(w.x,w.y,65,65/1.6,0,0,Math.PI*2);c.fill();c.stroke();
+   c.fillStyle='#ffb342';c.beginPath();c.ellipse(w.x,w.y,65*w.age/.7,40*w.age/.7,0,0,Math.PI*2);c.fill();
+  }
+  if(progress>.18&&progress<.92&&im.complete&&im.naturalWidth){
+   c.globalAlpha=Math.min(1,(progress-.18)*8,(.92-progress)*11);
+   drawSprite(c,im,col,row,w.x,w.y,175*campaign.scale/1.25,false,6,4);c.globalAlpha=1;
+  }
+  c.strokeStyle=`rgba(255,225,165,${Math.max(0,.48-progress*.45)})`;c.lineWidth=2;c.beginPath();c.ellipse(w.x,w.y,28+progress*65,9+progress*25,0,0,Math.PI*2);c.stroke();
+ }
+ c.restore();
+}
+function wormUpdate(dt){
+ if(campaign.phaseIndex!==1||!isDesert()){worms.length=0;return}
+ wormClock-=dt;desertTime+=dt;
+ if(wormClock<=0&&stats.health>0&&!adventure.hubOpen){
+  const ahead=(Math.random()-.5)*110;const site=campaign.clampPoint({x:player.x+ahead,y:player.y+(Math.random()-.5)*38},12,props);
+  if(site)worms.push({x:site.x,y:site.y,age:0,total:1.5,hit:false});
+  wormClock=4.1+Math.random()*2.7;audioSafe('ground.land',site);
+ }
+ for(const w of worms){
+  w.age+=dt;
+  if(!w.hit&&w.age>=.70){w.hit=true;if(Math.hypot(player.x-w.x,(player.y-w.y)*1.6)<65){const dx=player.x-w.x,dy=player.y-w.y,n=Math.hypot(dx,dy)||1;enemyPlayerHit({enemy:null,damage:8,dir:{x:dx/n,y:dy/n}})}}
+ }
+ for(let i=worms.length-1;i>=0;i--)if(worms[i].age>=worms[i].total)worms.splice(i,1);
+}
+function alphaStart(fromSave=false,pending=false){
+ if(wolf.boss||adventure.alphaDefeated)return;
+ signalTime=0;selectors.signal.hidden=true;
+ document.getElementById('routeHint').hidden=true;
+ if(typeof enemyRouteLeft!=='undefined')enemyRouteLeft=0;
+ const end=campaign.width-115*campaign.scale,point=campaign.clampPoint({x:end,y:campaign.offsetY+282*campaign.scale},27,props)||campaign.spawn(26);
+ const e=enemyBattle.spawn('champion','crystal',point,1);e.alpha=true;e.robot=false;e.kind='alpha';e.role='champion';e.name='Blitzwolfer Alfa';e.phase=1;e.radius=30;e.bodyHeight=178;
+ e.health=e.maxHealth=1600;e.damage=17;e.armor=.12;e.spawnLeft=0;e.attack=null;e.support=null;
+ Object.assign(e,{alphaMotion:'idle',timer:0,action:'circle',age:0,actionClock:2.0,orbit:e.id%2?1:-1,hitThisAction:false,howlCount:0,howlCooldown:3.1,stunTime:0,facing:'left'});
+ wolf.boss=e;wolf.rewardReady=false;
+ campaign.arena={left:campaign.width-720*campaign.scale,right:campaign.width-14*campaign.scale};
+ if(!pending){
+  enemyBanner('BLITZWOLFER ALFA','CUEVA DEL ALFA · JEFE DE TRES FASES',2.2,'boss');
+  audioSafe('wolf.howl',e);
+ }
+ if(!fromSave)gameSaveCurrent();
+}
+function audioSafe(name,at){try{audioPlay(name,at,{gain:.55,key:'alpha-'+name,interval:.5})}catch{}}
+function damageAlpha(e,damage){
+ if(!e?.alive||!(damage>0))return {damage:0,killed:false,blocked:false};
+ const reduction=e.action==='recover'?-.5:e.phase===3?.015:e.phase===2?.11:.19;
+ const actual=Math.max(1,Math.round(damage*(1-reduction)));e.health=Math.max(0,e.health-actual);e.hit=.2;
+ if(e.health<=0){e.alive=false;e.mode='defeat';e.alphaMotion='down';e.modeTime=0;e.action='down';e.age=0;signalTime=0;selectors.signal.hidden=true;e.attack=null;wolf.stun=0;wolf.rewardReady=false;enemyBanner('EL ALFA HA CAÍDO','ACÉRCATE AL ADN PARA RECUPERAR A BLITZWOLFER',3.8,'clear');gameSaveCurrent();return {damage:actual,killed:true,blocked:false}}
+ const next=e.health<=e.maxHealth*.27?3:e.health<=e.maxHealth*.62?2:1;
+ if(next>e.phase){
+  e.phase=next;
+  e.action='regroup';e.age=0;e.howlCooldown=next===2?1.1:.4;e.alphaMotion='stagger';
+  const heal=next===2?12:16;
+  stats.heal(heal);
+  stats.energy=Math.min(stats.config.maxEnergy,stats.energy+18);
+  enemyBanner('FASE '+next+' / 3',next===2?'AULLIDO SÓNICO Y SALTOS':'FURIA DEL ALFA · DEFENSA EXPUESTA',1.6,'boss');
+  signal('OMNITRIX · RECUPERACIÓN','Hasta +'+heal+' PV y +18 de energía. Prepárate para el aullido.');
+  signalTime=1.6;
+  selectors.hud.hidden=true;
+ }
+ return {damage:actual,killed:false,blocked:false};
+}
+function direction(x,y){const length=Math.hypot(x,y)||1;return{x:x/length,y:y/length}}
+function hitAlpha(e,p,n){
+ if(e.hitThisAction||stats.health<=0)return;
+ if(Math.hypot(p.x-e.x,(p.y-e.y)*(e.action==='howl'?1:1.5))>n.range)return;
+ const d=direction(p.x-e.x,p.y-e.y);
+ const success=enemyPlayerHit({enemy:e,damage:n.damage,dir:d});if(success){e.hitThisAction=true;if(n.stun)applyHowlStun(n.stun)}
+}
+function applyHowlStun(seconds){wolf.stun=Math.max(wolf.stun,seconds);keys.clear();pointer.active=false;selectors.stun.hidden=false;audioSafe('ghost.phase',wolf.boss)}
+function selectWolfAction(e,playerRef){
+ e.age=0;e.hitThisAction=false;e.charge=null;e.target={x:playerRef.x,y:playerRef.y};
+ const p=e.phase;
+ if(p>1&&e.howlCooldown<=0){e.action='howl';e.howlCooldown=p===3?6.5:7.5;e.howlCount=p===3?3:1;e.alphaMotion='windup';return}
+ const r=Math.random();e.action=p===1?(r<.55?'lunge':'circle'):(r<.40?'pounce':r<.70?'lunge':'circle');e.alphaMotion=e.action==='circle'?'circle':'windup';
+}
+function recoverAlpha(e,seconds){
+ e.action='recover';e.age=0;e.orbit*=-1;
+ e.recovery=seconds;e.alphaMotion='stagger';
+}
+function tickAlpha(e,dt,p,w){
+ if(e.alive&&(w.captured===e||e.skillHidden||e.skillLift>1))return;
+ e.modeTime+=dt;e.animationTime+=dt;e.hit=Math.max(0,e.hit-dt);
+ if(!e.alive){e.deadAge=(e.deadAge||0)+dt;if(e.deadAge>1.1)wolf.rewardReady=true;return}
+ e.howlCooldown-=dt;e.age+=dt;
+ const d=direction(p.x-e.x,p.y-e.y),r=Math.hypot(p.x-e.x,(p.y-e.y)*1.55),speed=e.phase===3?365:e.phase===2?270:220;
+ const move=(vx,vy)=>{const q=campaign.move(e,vx,vy,e.radius,props);e.x=q.x;e.y=q.y;};
+ e.facing=d.x>=0?'right':'left';
+ if(e.action==='regroup'){
+  if(e.age>=1.6){e.age=0;e.action='circle';e.alphaMotion='circle'}
+ }else if(e.action==='recover'){
+  if(e.age>=e.recovery){e.age=0;e.action='circle';e.alphaMotion='circle'}
+ }else if(e.action==='circle'){
+  e.alphaMotion='circle';const orbit=e.orbit;
+  move((d.x*.42-d.y*orbit*.75)*speed*dt,(d.y*.43+d.x*orbit*.45)*speed*dt);
+  if(e.age>1.25+(e.phase===1?.45:0)||r<70){selectWolfAction(e,p)}
+ }else if(e.action==='lunge'){
+  e.alphaMotion=e.age<.5?'windup':'dash';
+  if(e.age>.5&&e.age<1.12){
+   if(!e.charge)e.charge=direction(e.target.x-e.x,e.target.y-e.y);
+   const step=(e.phase===3?750:585)*dt;
+   move(e.charge.x*step,e.charge.y*step);hitAlpha(e,p,{range:52,damage:e.phase===3?24:17})}
+  if(e.age>=1.17)recoverAlpha(e,.95);
+ }else if(e.action==='pounce'){
+  e.alphaMotion=e.age<.42?'windup':'pounce';
+  if(e.age>=.42&&e.age<1.05){const v=direction(e.target.x-e.x,e.target.y-e.y);move(v.x*(e.phase===3?700:525)*dt,v.y*(e.phase===3?465:340)*dt);hitAlpha(e,p,{range:55,damage:e.phase===3?23:17,stun:.22})}
+  if(e.age>=1.15)recoverAlpha(e,1.1);
+ }else if(e.action==='howl'){
+  e.alphaMotion=e.age<.43?'windup':'howl';
+  if(e.age>.45&&e.age-dt<=.45)audioSafe('wolf.howl',e);
+  if(e.age>.45&&e.age<.74&&!e.hitThisAction){
+   const q=direction(p.x-e.x,p.y-e.y),distance=Math.hypot(p.x-e.x,p.y-e.y),aim=e.target||p,aimDir=direction(aim.x-e.x,aim.y-e.y);
+   if(distance<285&&q.x*aimDir.x+q.y*aimDir.y>.55)hitAlpha(e,p,{range:285,damage:e.phase===3?12:10,stun:e.phase===3?.32:.6});
+  }
+  if(e.age>=.93){e.howlCount--;if(e.howlCount>0){const side=e.orbit*(e.howlCount%2?1:-1),point=campaign.clampPoint({x:p.x+side*125,y:p.y+(e.howlCount%2?45:-45)},e.radius,props);if(point){e.x=point.x;e.y=point.y}e.target={x:p.x,y:p.y};e.age=0;e.hitThisAction=false;e.alphaMotion='windup';}else recoverAlpha(e,1.7)}
+ }
+ e.mode=e.action;e.modeTime=e.age;
+}
+const baseEnemyTick=enemyGameTick;
+enemyGameTick=function(dt,before){
+ baseEnemyTick(dt,before);
+ if(!isDesert()||adventure.hubOpen)return;
+ if(stats.health<=0){clearOverlays();return}
+ if(signalTime>0){
+  signalTime=Math.max(0,signalTime-dt);
+  selectors.signal.hidden=signalTime===0;
+ }
+ wormUpdate(dt);
+ if(campaign.phaseIndex===2&&encounters.complete&&!wolf.boss&&!adventure.alphaDefeated&&player.x>=campaign.width-640*campaign.scale)alphaStart();
+ if(wolf.stun>0){wolf.stun=Math.max(0,wolf.stun-dt);keys.clear();pointer.active=false;player.moving=false;selectors.stun.hidden=wolf.stun<=0}else selectors.stun.hidden=true;
+ const b=wolf.boss;if(b&&!adventure.alphaDefeated){
+  selectors.hud.hidden=b.action==='regroup';selectors.phase.textContent='FASE '+b.phase+' / 3';selectors.life.style.width=(b.health/b.maxHealth*100).toFixed(2)+'%';
+  selectors.notice.textContent=b.alive&&b.action==='recover'?'¡CONTRAATACA! · DAÑO ×1,5':
+   b.alive&&b.alphaMotion==='windup'?({howl:'AULLIDO · SAL DEL CONO',lunge:'EMBESTIDA · ESQUIVA DE LADO',pounce:'SALTO · SAL DEL CÍRCULO'})[b.action]:
+   b.alive?(b.phase===1?'Rodeos y embestidas':b.phase===2?'Aullido sónico · saltos y esquivas':'Aullidos encadenados · máxima velocidad'):wolf.rewardReady?'ACÉRCATE AL CRISTAL VERDE':'EL ALFA HA SIDO DERROTADO';
+  if(!b.alive&&wolf.rewardReady&&!adventure.alphaDefeated&&Math.hypot(player.x-b.x,(player.y-b.y)*1.5)<70)alphaCollect();
+ }else selectors.hud.hidden=true;
+};
+function alphaCollect(){if(adventure.alphaDefeated)return;
+ adventure.alphaDefeated=true;wolf.rewardReady=false;campaignUnlocks.blitzwolfer=true;
+ enemyHudSignature='';enemyBannerLeft=0;enemyUI.banner.classList.remove('show');
+ enemySyncUI();
+ state.kills++;stats.awardXP(450);evolutionSave();refreshCampaignAlienLocks();
+ campaign.arena=null;wolf.rewardVisible=true;selectors.reward.hidden=false;selectors.hud.hidden=true;keys.clear();pointer.active=false;
+ document.getElementById('desertTryWolf').focus({preventScroll:true});
+ document.getElementById('desertRouteState').textContent='ADN recuperado · Exploración libre';gameSaveCurrent();
+}
+function closeReward(tryWolf){
+ if(!wolf.rewardVisible)return;
+ selectors.reward.hidden=true;wolf.rewardVisible=false;
+ if(tryWolf){returnToBen();stats.energy=stats.config.maxEnergy;stats.rechargeLocked=false;stats.rechargeLeft=0;selectSlot(8);game.focus({preventScroll:true});gameSaveCurrent()}
+ else adventureShowHub();
+}
+const oldUpdateUI=campaignUpdateUI;
+campaignUpdateUI=function(){oldUpdateUI();if(!isDesert())return;
+ const i=campaign.phaseIndex;campaignUI.campaignPhase.textContent='MUNDO 3 · '+zoneNames[i];
+ campaignUI.campaignExitLabel.textContent=i===0?'CAMINO DE LAS DUNAS':i===1?'ENTRADA DE LA CUEVA':'GUARDIÁN DEL ADN';
+ campaignUI.campaignExitTitle.textContent=i===0?'Abandona el pueblo':i===1?'Sigue las huellas del Alfa':'La guarida del Alfa';
+ campaignUI.campaignEnter.querySelector('span').textContent=i===0?'Salir del pueblo':i===1?'Entrar a la cueva':'Volver al selector';
+};
+const oldSyncUI=enemySyncUI;
+enemySyncUI=function(){oldSyncUI();if(!isDesert())return;
+ if(!enemyUI.boss.hidden){
+  enemyUI.boss.querySelector('strong').textContent='CENTINELA DE VILGAX';
+  enemyUI.boss.querySelector('span').textContent='UNIDAD DE ASALTO';
+ }
+ if(adventure.alphaDefeated&&campaign.phaseIndex===2&&encounters.complete){
+  enemyUI.status.innerHTML='<span>ADN DE BLITZWOLFER</span><em>RECUPERADO</em>';
+ }else if(wolf.boss&&!adventure.alphaDefeated){enemyUI.boss.hidden=true;enemyUI.status.innerHTML='<span>BLITZWOLFER ALFA · FASE '+wolf.boss.phase+' / 3</span><em>'+(!wolf.boss.alive?'ESCANEA EL ADN':wolf.boss.action==='howl'?'¡ESQUIVA EL AULLIDO!':'JEFE DE LA CUEVA')+'</em>';}
+ else if(campaign.phaseIndex===1&&stats.health>0&&!encounters.current)enemyUI.status.innerHTML='<span>DESIERTO ABIERTO</span><em>ATENTO A LOS GUSANOS DE ARENA</em>';
+ if(stats.health<=0){
+  enemyUI.defeat.querySelector('span').textContent='DESIERTO DEL AULLIDO';
+  if(wolf.boss)document.getElementById('retryEncounter').textContent='Reintentar contra el Alfa';
+ }
+};
+const oldRetry=enemyRetry;
+enemyRetry=function(){
+ if(!isDesert())return oldRetry();
+ worms.length=0;wormClock=4.3;
+ if(!wolf.boss){
+  if(encounters.complete){
+   // Un gusano puede alcanzar a Ben después de despejar las dunas.
+   stats.setHealth(stats.config.maxHealth);stats.drainEvents();
+   stats.energy=stats.config.maxEnergy;stats.rechargeLocked=false;stats.rechargeLeft=0;
+   campaignResetEffects();player.x=campaign.exit.x;player.y=campaign.exit.y;
+   enemyUI.defeat.hidden=true;keys.clear();syncHud();campaignCamera(0,true);
+   campaignUpdateUI();game.focus({preventScroll:true});gameSaveCurrent();
+   return;
+  }
+  return oldRetry();
+ }
+ campaignResetEffects();stats.setHealth(stats.config.maxHealth);stats.energy=stats.config.maxEnergy;stats.rechargeLocked=false;stats.rechargeLeft=0;
+ stats.drainEvents();enemyRouteLeft=0;enemyInvulUntil=1.5;enemyStaggerUntil=0;
+ enemyBattle.reset(2);encounters.index=encounters.cleared=encounters.plan.length;encounters.current=null;encounters.pending=[];encounters.complete=true;
+ wolf.boss=null;wolf.rewardReady=false;wolf.stun=0;selectors.stun.hidden=true;
+ const x=campaign.width-660*campaign.scale,y=campaign.offsetY+290*campaign.scale;
+ const at=campaign.clampPoint({x,y},HUMAN.radius,props)||campaign.spawn(HUMAN.radius);
+ player.x=at.x;player.y=at.y;player.selectedAlien=-1;player.pendingForm=null;player.mode='idle';player.modeTime=0;enemyUI.defeat.hidden=true;keys.clear();pointer.active=false;dummyList=enemyBattle.enemies;
+ alphaStart();syncHud();campaignCamera(0,true);game.focus({preventScroll:true});gameSaveCurrent();return at;
+};
+document.getElementById('retryEncounter').addEventListener('click',e=>{if(isDesert()){e.stopImmediatePropagation();enemyRetry()}},{capture:true});
+const oldResume=adventureResumeCheckpoint;
+adventureResumeCheckpoint=function(record){if(!isDesert())return oldResume(record);
+ if(!adventure.alphaDefeated&&campaign.phaseIndex===2&&['alpha','alpha-reward'].includes(record.checkpoint?.kind)){
+  encounters.index=encounters.cleared=encounters.plan.length;encounters.current=null;encounters.pending=[];encounters.complete=true;
+  if(record.checkpoint.kind==='alpha-reward'){
+   alphaStart(true,true);wolf.boss.alive=false;wolf.boss.health=0;wolf.boss.mode='defeat';wolf.boss.alphaMotion='down';wolf.boss.deadAge=2;wolf.rewardReady=true;
+  }else alphaStart(true);
+ }
+ if(adventure.alphaDefeated){campaignUnlocks.blitzwolfer=true;refreshCampaignAlienLocks();}
+};
+const oldRoute=enemyShowRoute;
+enemyShowRoute=function(complete){oldRoute(complete);
+ if(isDesert()&&!complete&&encounters.cleared===3){
+  const clues=[
+   ['BEN · RASTRO DE METAL','A los nuevos ni un rasguño. Los más grandes tienen marcas de garras.'],
+   ['OMNITRIX · ALERTA SÍSMICA','Cuando tiemble la arena, sal del círculo antes de que emerja el gusano.'],
+   ['BEN · ÚLTIMA SEÑAL','Vinieron a cazarlo. Ahora el Alfa cree que yo también soy uno de ellos.']
+  ];
+  signal(...clues[campaign.phaseIndex]);
+  if(campaign.phaseIndex===2)audioSafe('wolf.howl',player);
+ }
+ if(isDesert())document.querySelector('#routeHint small').textContent=complete?(campaign.phaseIndex===0?'Ruta del desierto':campaign.phaseIndex===1?'Entrada de la cueva':'Guarida del Alfa'):'Siguiente patrulla robótica'};
+// Si un aullido alcanza a Ben, los movimientos y combos se bloquean un instante.
+// Mientras está abierto el premio, solo sus dos acciones pueden recibir controles.
+document.addEventListener('keydown',event=>{
+ if(!wolf.rewardVisible)return;
+ event.stopImmediatePropagation();
+ if(event.key==='Tab'){
+  event.preventDefault();
+  const first=document.getElementById('desertTryWolf'),last=document.getElementById('desertReturnHub');
+  (document.activeElement===first?last:first).focus();
+ }else if(event.key==='Escape'){event.preventDefault();closeReward(false)}
+ else if(!['Enter',' '].includes(event.key))event.preventDefault();
+},true);
+document.addEventListener('pointerdown',event=>{
+ if(event.target===game&&isDesert()&&(wolf.stun>0||wolf.rewardVisible))event.stopImmediatePropagation();
+},true);
+const oldMove=campaignMovePlayer;
+campaignMovePlayer=function(x,y){if(isDesert()&&wolf.stun>0)return;return oldMove(x,y)};
+document.addEventListener('keydown',event=>{if(isDesert()&&wolf.stun>0&&['w','a','s','d',' ','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','f','F'].includes(event.key)){event.preventDefault();event.stopImmediatePropagation()}},true);
+ensureUI();
+window.BlitzDesert={get rewardOpen(){return wolf.rewardVisible},get bossAlive(){return !!wolf.boss?.alive},get rewardReady(){return !!wolf.boss&&!wolf.boss.alive&&!adventure.alphaDefeated},get state(){return {story:adventure.story,phase:campaign.phaseIndex,alphaDefeated:!!adventure.alphaDefeated,bossPhase:wolf.boss?.phase||0,activeWorms:worms.length}},level,enter:desertChoose,debug:{alphaStart,wormUpdate}};
+console.info('[Mundo 3] Pueblo, desierto, cueva y Blitzwolfer Alfa cargados.');
+})();
+/* Modo de pruebas F1: saltar a sectores sin completar combates ni regalar ADN.
+ * Módulo aditivo sobre V44 + Mundo 3. Todos los saltos se ejecutan en memoria.
+ */
+(()=>{
+'use strict';
+const ID='devTravelPanel';
+const worldNames={eternals:'CAMINO DE LOS ETERNOS',circus:'CIRCO DE ZOMBOZO',desert:'DESIERTO DEL ALFA'};
+const zoneNames={eternals:['Calles y parques','Castillo de los Eternos','Laboratorio del Rey Eterno'],circus:['Vestíbulo de la carpa','Espectáculo de obstáculos','Escenario de Zombozo'],desert:['Pueblo fronterizo','Mar de dunas','Cueva del Alfa']};
+const checkpoints=[{id:'start',name:'Inicio del sector',icon:'↩',note:'Conserva los encuentros de este sector'},{id:'quarter',name:'Primera zona',icon:'I',note:'Salta las patrullas anteriores'},{id:'middle',name:'Mitad del mapa',icon:'II',note:'Salta directamente a la zona central'},{id:'last',name:'Último combate',icon:'III',note:'Deja disponible la última oleada'},{id:'exit',name:'Salida / siguiente puerta',icon:'⇥',note:'Salta todas las oleadas del sector'}];
+let open=false,testing=false,restoring=false,originSlot=null;
+const originalSave=gameSaveCurrent;
+// No convertir los saltos de depuración en progreso real por el guardado automático.
+gameSaveCurrent=function(...args){if(testing&&!restoring)return false;return originalSave(...args)};
+// Las recompensas también escriben mediante writeLegacy -> Bank.commit.
+// Bloquear solo gameSaveCurrent dejaría escapar un ADN obtenido durante la prueba.
+if(typeof Ben10SaveBank?.commit==='function'){
+ const originalCommit=Ben10SaveBank.commit.bind(Ben10SaveBank);
+ Ben10SaveBank.commit=function(...args){if(testing&&!restoring)return false;return originalCommit(...args)};
+}
+// Si el jugador inicia otra ranura desde el menú, termina el modo de pruebas.
+if(typeof Ben10SaveBank?.activate==='function'){
+ const originalActivate=Ben10SaveBank.activate.bind(Ben10SaveBank);
+ Ben10SaveBank.activate=function(...args){if(testing&&!restoring){testing=false;originSlot=null;$('devTravelBadge').hidden=true;}return originalActivate(...args)};
+}
+const previousUpdate=update;
+update=function(dt){if(open||window.BlitzDesert?.rewardOpen)return;return previousUpdate(dt)};
+
+const wrapper=document.createElement('section');wrapper.id=ID;wrapper.hidden=true;wrapper.setAttribute('role','dialog');wrapper.setAttribute('aria-modal','true');wrapper.setAttribute('aria-label','Panel de desarrollador, salto de zonas');
+wrapper.innerHTML=`<div class="dev-travel-window"><header class="dev-travel-header"><div><small>OMNITRIX · HERRAMIENTAS DE DESARROLLO</small><h2>Salto de zonas <kbd>F1</kbd></h2></div><button type="button" id="devTravelClose" aria-label="Cerrar panel">✕</button></header><div class="dev-travel-info"><strong id="devTravelWorld">MUNDO</strong><span id="devTravelCurrent">Zona actual</span></div><p class="dev-travel-help">Elige un tramo y un punto para probarlo. Se omiten los combates anteriores, pero <b>no se regalan ADN ni victorias</b>.</p><div class="dev-travel-zones" id="devTravelZones"></div><div class="dev-travel-points" id="devTravelPoints"></div><div class="dev-travel-footer"><div class="dev-travel-warning" id="devTravelWarning">Los saltos activan un modo de pruebas temporal: no se sobrescribe tu partida.</div><div class="dev-travel-actions"><button type="button" id="devTravelRestore">Volver a mi partida guardada</button><button type="button" id="devTravelExit">Cerrar <kbd>Esc</kbd></button></div></div></div>`;
+document.body.append(wrapper);
+const $=id=>document.getElementById(id);
+let chosen=0;
+function story(){return ['eternals','circus','desert'].includes(adventure.story)?adventure.story:null}
+function canOpen(){return !!story()&&Ben10MainMenu?.state?.screen==='game'&&!comicOpen&&!adventure.hubOpen&&!kingRewardOpen&&!zombozoRewardOpen&&!(window.BlitzDesert?.state&&$('desertReward')&&!$('desertReward').hidden)}
+function currentCount(){return zoneNames[story()]?.length||0}
+function draw(){const s=story();if(!s)return;
+ $('devTravelWorld').textContent=worldNames[s];$('devTravelCurrent').textContent='En este momento: '+(adventure.mode==='mirror'?'Ruta Cristal':adventure.mode==='entrance'?'Entrada al circo':zoneNames[s][Math.min(campaign.phaseIndex,2)]);
+ chosen=Math.max(0,Math.min(2,chosen));const container=$('devTravelZones');container.replaceChildren();
+ zoneNames[s].forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.className='dev-travel-zone'+(chosen===i?' selected':'');b.textContent=(i+1)+' · '+name;b.setAttribute('aria-pressed',String(chosen===i));b.addEventListener('click',()=>{chosen=i;draw()});container.append(b)});
+ const points=$('devTravelPoints');points.replaceChildren();
+ for(const p of checkpoints){const b=document.createElement('button');b.type='button';b.className='dev-travel-point';b.innerHTML=`<span class="dev-travel-symbol">${p.icon}</span><span><strong>${p.name}</strong><small>${p.note}</small></span>`;b.addEventListener('click',()=>jump(chosen,p.id));points.append(b)}
+ if(s!=='desert'){
+  const practice=document.createElement('button');
+  practice.type='button';practice.id='devPracticeDesert';practice.className='dev-travel-point';
+  practice.innerHTML='<span class="dev-travel-symbol">Ⅲ</span><span><strong>Probar el desierto</strong><small>Entrar al pueblo sin alterar la campaña</small></span>';
+  practice.addEventListener('click',()=>{
+   if(!canOpen())return;
+   activateTests();hide();cleanMirror();
+   adventureStopVoice();adventure.dialogueLeft=0;$('circusDialogue').hidden=true;
+   adventure.eternalsCleared=true;
+   adventure.alphaDefeated=false;
+   stats.setHealth(stats.config.maxHealth);
+   returnToBen();
+   stats.setHealth(stats.config.maxHealth);
+   stats.energy=stats.config.maxEnergy;stats.rechargeLocked=false;stats.rechargeLeft=0;
+   enemyUI.defeat.hidden=true;
+   window.BlitzDesert.enter();
+  });
+  points.append(practice);
+ }
+ if(chosen===2){const boss=document.createElement('button');boss.type='button';boss.className='dev-travel-point dev-travel-boss';boss.innerHTML='<span class="dev-travel-symbol">★</span><span><strong>Probar jefe final</strong><small>Omite todas las oleadas; aparece el jefe sin desbloquear el ADN</small></span>';boss.addEventListener('click',()=>jump(2,'boss'));points.append(boss)}
+ $('devTravelRestore').disabled=!testing;$('devTravelWarning').textContent=testing?'MODO PRUEBAS ACTIVO · Los saltos no se guardan. Usa «Volver a mi partida» para restaurar tus datos.':'Al realizar un salto se activa el modo pruebas: tu partida guardada no se sobrescribe.';
+}
+function show(){if(!canOpen())return false;try{if(typeof toggleWheel==='function')toggleWheel(false);if(typeof toggleProgressionPanel==='function')toggleProgressionPanel(false);if(typeof toggleAdminPanel==='function')toggleAdminPanel(false)}catch{}chosen=Math.min(2,Math.max(0,campaign.phaseIndex));draw();open=true;wrapper.hidden=false;keys.clear();pointer.active=false;$('devTravelClose').focus({preventScroll:true});return true}
+function hide(){wrapper.hidden=true;open=false;keys.clear();pointer.active=false;if(!adventure.hubOpen&&Ben10MainMenu.state.screen==='game')game.focus({preventScroll:true})}
+function activateTests(){if(testing)return;originSlot=Ben10SaveBank.active;testing=true;$('devTravelBadge').hidden=false;}
+function cleanMirror(){if(adventure.mode!=='mirror')return;adventure.mode='circus';document.body.classList.remove('mirror-active');$('mirrorHUD').hidden=true;$('watchShortcut').disabled=false;}
+function positionFor(phase,kind){
+ const scale=campaign.scale,width=campaign.width,plan=encounters.plan||[];
+ if(kind==='boss'){
+  if(story()==='desert'||story()==='circus')return width-(story()==='desert'?685:575)*scale;
+  const chapter=campaign.phase||campaign.data.chapters[phase],r=campaign.rooms.at(-1);return (r.x-chapter.x+r.width*.30)*scale-40*scale;
+ }
+ if(kind==='last'&&plan.length)return Math.max(45*scale,plan[plan.length-1].trigger-90*scale);
+ if(kind==='exit')return campaign.exit.x-25*scale;
+ if(kind==='start')return Math.min(width-180*scale,125*scale);
+ const ratio=kind==='quarter'?.29:.55;
+ return Math.max(45*scale,Math.min(width-135*scale,width*ratio));
+}
+function skipPlan(x,kind){
+ const plan=encounters.plan||[];
+ let skipped=kind==='boss'||kind==='exit'?plan.length:kind==='start'?0:kind==='last'?Math.max(0,plan.length-1):plan.filter(p=>p.trigger<x+22*campaign.scale).length;
+ skipped=Math.max(0,Math.min(plan.length,skipped));
+ enemyBattle.reset(campaign.phaseIndex);dummyList=enemyBattle.enemies;
+ encounters.index=skipped;encounters.cleared=skipped;encounters.complete=skipped>=plan.length;encounters.current=null;encounters.pending=[];encounters.wave=0;encounters.between=0;encounters.spawnClock=0;encounters.lastClear=null;
+ campaign.arena=null;return skipped;
+}
+function jump(phase,kind){const s=story();if(!s||!canOpen()){hide();return false}if(phase<0||phase>=3)return false;
+ // Guardar el lugar real sólo en la ranura existente; no se toca el ADN ni las recompensas.
+ activateTests();hide();
+ keys.clear();pointer.active=false;returnToBen();
+ if(s==='circus'){cleanMirror();adventure.mode='circus';adventureUseData();$('circusDialogue').hidden=true;adventure.dialogueLeft=0;}
+ if(s==='desert'){adventure.mode='desert';adventureUseData();}
+ campaignSetPhase(phase);
+ if(s==='desert'&&kind==='boss')adventure.alphaDefeated=false; // Solo en memoria, para repetir la pelea.
+ const x=positionFor(phase,kind);
+ const target={x:Math.max(25*campaign.scale,Math.min(campaign.walkEnd-20,x)),y:campaign.offsetY+283*campaign.scale};
+ let at=campaign.clampPoint(target,HUMAN.radius,props,{ignoreProps:true})||campaign.spawn(HUMAN.radius);
+ if(!Number.isFinite(at.x)||!Number.isFinite(at.y))at=campaign.spawn(HUMAN.radius);
+ player.x=at.x;player.y=at.y;player.dir='right';player.actionDir='right';player.faceX=1;player.faceY=0;player.actionX=1;player.actionY=0;player.mode='idle';player.moving=false;
+ skipPlan(at.x,kind);
+ if(s==='circus'&&phase===2&&kind==='boss')adventure.circusRouteCleared=true;
+ stats.setHealth(stats.config.maxHealth);stats.energy=stats.config.maxEnergy;stats.rechargeLocked=false;stats.rechargeLeft=0;
+ if(kind==='boss'&&s==='eternals'){
+  // kingGameTick inicia automáticamente al acercarse al disparador con las oleadas limpias.
+  const chapter=campaign.phase||campaign.data.chapters[phase],room=campaign.rooms.at(-1),trigger=(room.x-chapter.x+room.width*.30)*campaign.scale;
+  player.x=Math.min(campaign.walkEnd-20,Math.max(player.x,trigger+12));
+ }
+ if(kind==='boss'&&s==='circus')player.x=Math.min(campaign.walkEnd-20,Math.max(player.x,campaign.width-525*campaign.scale));
+ if(kind==='boss'&&s==='desert')player.x=Math.min(campaign.walkEnd-20,Math.max(player.x,campaign.width-625*campaign.scale));
+ if(typeof enemyRouteLeft!=='undefined')enemyRouteLeft=0;
+ $('routeHint').hidden=true;enemyUI.defeat.hidden=true;
+ if(typeof enemyInvulUntil!=='undefined')enemyInvulUntil=enemyBattle.time+1.5;
+ try{campaignCamera(0,true);campaignUpdateUI();enemySyncUI();syncHud();}catch(err){console.warn('[F1] La interfaz actualizará en el siguiente cuadro:',err)}
+ enemyBanner('SALTO DE PRUEBA',zoneNames[s][phase]+' · '+(kind==='boss'?'JEFE FINAL':kind==='exit'?'SALIDA':kind==='last'?'ÚLTIMO COMBATE':kind==='middle'?'MITAD':kind==='quarter'?'PRIMERA ZONA':'INICIO'),2,'signal');
+ game.focus({preventScroll:true});return true;
+}
+function restore(){if(!testing)return;const slot=originSlot;if(slot===null||slot===undefined){console.warn('[F1] No había una ranura activa para restaurar');return;}hide();restoring=true;testing=false;try{gameLoadSlot(slot);$('devTravelBadge').hidden=true;}catch(err){testing=true;console.error('[F1] No se pudo restaurar la ranura:',err)}finally{restoring=false}}
+const badge=document.createElement('div');badge.id='devTravelBadge';badge.hidden=true;badge.textContent='F1 · MODO PRUEBAS · SIN GUARDAR';document.body.append(badge);badge.addEventListener('click',()=>show());
+$('devTravelClose').addEventListener('click',hide);$('devTravelExit').addEventListener('click',hide);$('devTravelRestore').addEventListener('click',restore);
+window.addEventListener('keydown',event=>{
+ if(event.key==='F1'){event.preventDefault();event.stopImmediatePropagation();if(open)hide();else show();return}
+ if(!open)return;
+ if(event.key==='Escape'){event.preventDefault();event.stopImmediatePropagation();hide();return}
+ if(event.key==='Tab'){
+  const controls=[...wrapper.querySelectorAll('button:not(:disabled)')];
+  const index=controls.indexOf(document.activeElement);
+  controls[(index+controls.length+(event.shiftKey?-1:1))%controls.length].focus();
+  event.preventDefault();event.stopImmediatePropagation();return;
+ }
+ if(['Shift','Enter',' '].includes(event.key)){event.stopPropagation();return}
+ event.preventDefault();event.stopImmediatePropagation();
+},true);
+// Si el jugador regresa al menú durante una prueba, el guardado permanece inalterado.
+// F1 sigue disponible para volver a la ranura original en esta misma sesión.
+window.Ben10DevTravel={get isOpen(){return open},get testing(){return testing},get chosen(){return chosen},show,hide,jump,restore,zoneNames};
+console.info('[F1] Saltos de desarrollo listos: zonas, último combate, salida y jefes.');
+})();
+// DESERT_END
 const readyPromise=Promise.all([zombozoArt.ready,circusArt.ready,healthPickupArt.ready,Ben10SecretDNA.ready,kingArt.ready,enemyArt.ready,campaignArt.ready,loadImage(sheet),loadImage(verticalSheet),loadImage(watchSheet),loadImage(fourArmsSheet),loadImage(heatblastSheet),loadImage(diamondheadSheet),loadImage(xlr8Sheet),loadImage(cannonboltSheet),loadImage(ghostfreakSheet),loadImage(stinkflySheet),loadImage(wildvineSheet),loadImage(wildThornSheet),loadImage(blitzwolferSheet),loadImage(upgradeSheet)]).then(()=>{
  mainAtlas=prepareAtlas(sheet,8,14,[8,8,8,8,4,4,4,6,6,5,8,4,6,8]);
  verticalAtlas=prepareAtlas(verticalSheet,8,4,[8,8,8,8]);

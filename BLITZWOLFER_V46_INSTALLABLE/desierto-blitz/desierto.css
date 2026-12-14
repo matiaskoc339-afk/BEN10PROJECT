@@ -26,3 +26,18 @@
 .desert-reward-shell button:hover{background:#4c6933}
 body.desert-active #villainHub:not([hidden]){background:radial-gradient(ellipse at 40% 20%,#5c4336,#070e0deb 85%)}
 @media(max-width:620px){.villain-grid:has(#chooseDesert){grid-template-columns:1fr}.villain-grid:has(#chooseDesert) .villain-future{grid-column:auto;grid-template-columns:1fr}.desert-reward-shell{grid-template-columns:1fr}.desert-reward-shell>img{height:145px;min-height:145px}.desert-reward-shell>div{padding:15px}.desert-reward-shell h2{font-size:20px}#desertBossHUD{width:90vw;top:6px}.desert-boss-head{flex-wrap:wrap}}
+
+/* Mantener despejadas la vida de Ben y las señales de los ataques. */
+#desertBossHUD{top:auto;bottom:18px;width:min(545px,60vw);padding:10px 15px;pointer-events:none}
+#desertStun{top:17%;padding:7px 11px;pointer-events:none}
+#desertSignal{position:fixed;z-index:7;bottom:20px;left:50%;transform:translateX(-50%);width:min(550px,65vw);padding:12px 18px;background:linear-gradient(100deg,#25190ff5,#171916ef);border:1px solid #a97748;border-left:4px solid #f6b365;box-shadow:0 6px 24px #0006;color:#fff2da;font:15px/1.4 'Trebuchet MS',sans-serif;pointer-events:none}
+#desertSignal strong{display:block;color:#ffc482;font:700 11px Consolas,monospace;letter-spacing:1.5px;margin-bottom:5px}
+#desertSignal[hidden],.main-menu-active #desertSignal,.main-menu-active #desertBossHUD,.main-menu-active #desertStun,.main-menu-active #devTravelBadge,.villain-select #desertSignal,.villain-select #desertBossHUD{display:none}
+.desert-reward-shell button:focus-visible{outline:3px solid #d6ff93;outline-offset:3px}
+@media(max-height:800px){
+ .villain-grid:has(#chooseDesert){gap:12px}
+ .villain-grid:has(#chooseDesert) .villain-future>div{padding:8px;min-height:0}
+ .villain-grid:has(#chooseDesert) .villain-card img{height:clamp(85px,20vh,155px)}
+ #desertBossHUD{bottom:10px;padding:7px 13px}
+ .desert-boss-track{margin:5px 0;height:10px}
+}
