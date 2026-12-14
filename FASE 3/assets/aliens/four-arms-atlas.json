@@ -1,0 +1,12 @@
+{
+  "cols": 8,
+  "rows": 22,
+  "cellWidth": 248,
+  "cellHeight": 204,
+  "anchorX": 124,
+  "anchorY": 192,
+  "bodyHeight": 160,
+  "resolutionScale": 2,
+  "quality": "HD",
+  "registration": "torso-centre-and-ground"
+}

@@ -1,0 +1,28 @@
+/* Mundo 3 · Interfaz y selector, conservando el HUD nativo */
+.villain-grid:has(#chooseDesert){grid-template-columns:1fr 1fr}
+.villain-grid:has(#chooseDesert) .villain-future{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.desert-villain-card{border-color:#e1ac78!important;background:#302018!important}
+.desert-villain-card>span{color:#e5ba89!important}
+.desert-villain-card>b{background:#dba56e!important;color:#332017!important}
+.desert-villain-card img{object-position:center 30%}
+#desertBossHUD{position:fixed;z-index:12;left:50%;top:24px;transform:translateX(-50%);width:min(640px,75vw);background:linear-gradient(135deg,#211e2ae9,#161421ed);border:2px solid #d5a6b9;box-shadow:0 0 0 4px #070a0b,0 9px 34px #0009;color:#f5e6e8;padding:10px 14px 12px;font-family:Consolas,monospace;pointer-events:none}
+#desertBossHUD[hidden],#desertStun[hidden],#desertReward[hidden]{display:none!important}
+.desert-boss-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.desert-boss-head span{font-size:9px;letter-spacing:1px;color:#dcc1c7}
+.desert-boss-head strong{font-size:15px;letter-spacing:2px;color:#ffdbda}
+.desert-boss-head em{font-size:10px;color:#fcce8f;font-style:normal;white-space:nowrap}
+.desert-boss-track{height:13px;margin:10px 0 7px;border:1px solid #b38a90;background:#120d18;box-shadow:inset 0 0 8px #0008}
+.desert-boss-track i{display:block;background:linear-gradient(90deg,#8e3c68,#f1a7ab);height:100%;width:100%;box-shadow:0 0 12px #dc7295;transition:width .1s}
+#desertBossNotice{font-size:11px;color:#d8bfc9;letter-spacing:.6px}
+#desertStun{position:fixed;z-index:16;top:130px;left:50%;transform:translateX(-50%);padding:10px 16px;color:#f5ddfd;background:#2b1747e6;border:1px solid #ba90f3;box-shadow:0 0 24px #ad73e580;font:700 14px Consolas,monospace;letter-spacing:1px}
+#desertReward{position:fixed;inset:0;z-index:94;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#4b382ce8,#06080beF);padding:18px}
+.desert-reward-shell{display:grid;grid-template-columns:minmax(150px,250px) minmax(220px,425px);max-width:min(770px,95vw);background:#14231c;color:#e9efd8;border:3px solid #abce80;box-shadow:0 12px 60px #000a,0 0 0 5px #1a130f}
+.desert-reward-shell>img{width:100%;height:100%;min-height:250px;object-fit:cover}
+.desert-reward-shell>div{padding:30px 22px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.desert-reward-shell span{font:11px Consolas,monospace;color:#b8e17c;letter-spacing:2px}
+.desert-reward-shell h2{font:700 26px 'Trebuchet MS',Arial,sans-serif;margin:0;color:#e7ffd0}
+.desert-reward-shell p{font:14px/1.6 Arial,sans-serif;margin:0 0 12px;color:#b9c7b3}
+.desert-reward-shell button{display:block;padding:12px 14px;border:1px solid #94c67c;background:#2e4829;color:#ecf9e0;cursor:pointer;font:700 12px Consolas,monospace}
+.desert-reward-shell button:hover{background:#4c6933}
+body.desert-active #villainHub:not([hidden]){background:radial-gradient(ellipse at 40% 20%,#5c4336,#070e0deb 85%)}
+@media(max-width:620px){.villain-grid:has(#chooseDesert){grid-template-columns:1fr}.villain-grid:has(#chooseDesert) .villain-future{grid-column:auto;grid-template-columns:1fr}.desert-reward-shell{grid-template-columns:1fr}.desert-reward-shell>img{height:145px;min-height:145px}.desert-reward-shell>div{padding:15px}.desert-reward-shell h2{font-size:20px}#desertBossHUD{width:90vw;top:6px}.desert-boss-head{flex-wrap:wrap}}

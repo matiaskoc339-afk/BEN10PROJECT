@@ -1,0 +1,27 @@
+/* Panel de pruebas F1. Independiente del panel F9 de puntos. */
+#devTravelPanel[hidden],#devTravelBadge[hidden]{display:none!important}
+#devTravelPanel{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:rgba(1,8,8,.85);color:#e6ffd9;font-family:'Trebuchet MS',Arial,sans-serif}
+.dev-travel-window{width:min(860px,95vw);max-height:92vh;overflow:auto;padding:20px 22px 18px;background:linear-gradient(135deg,#18352b,#0b1815 80%);border:2px solid #94d65a;box-shadow:0 0 0 5px #08140d,0 0 50px #000b}
+.dev-travel-header,.dev-travel-info,.dev-travel-actions{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.dev-travel-header small{font:10px Consolas,monospace;letter-spacing:1.5px;color:#a3e883}
+.dev-travel-header h2{font-size:27px;margin:5px 0 11px;letter-spacing:1px}
+.dev-travel-header kbd,.dev-travel-actions kbd{font:11px Consolas,monospace;border:1px solid #718a65;background:#102417;padding:3px 6px;color:#c6ffa6}
+#devTravelClose{font-size:20px;color:#d7f3d0;background:#29442e;border:1px solid #618753;width:36px;height:36px}
+.dev-travel-info{border-top:1px solid #648250;border-bottom:1px solid #648250;padding:11px 0;flex-wrap:wrap;font:12px Consolas,monospace}
+.dev-travel-info strong{color:#c6ff9a}.dev-travel-info span{color:#adc19d}
+.dev-travel-help{font:12px/1.55 Arial,sans-serif;color:#c1cfba;margin:12px 0 15px}.dev-travel-help b{color:#e7f6b4}
+.dev-travel-zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.dev-travel-zone{min-height:60px;padding:9px 11px;border:1px solid #678b54;background:#173022;color:#c9dabc;font:700 12px/1.4 Consolas,monospace;text-align:left;cursor:pointer}
+.dev-travel-zone.selected{border:2px solid #d6ff9a;background:#315a37;color:#fff}.dev-travel-zone:hover{filter:brightness(1.2)}
+.dev-travel-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dev-travel-point{display:flex;align-items:center;gap:13px;padding:13px;border:1px solid #506a43;background:#101f17;color:#dfefcc;text-align:left;cursor:pointer;min-height:74px}
+.dev-travel-point:hover,.dev-travel-point:focus-visible{background:#24402a;border-color:#b8f378;outline:none}
+.dev-travel-point>span:nth-child(2){display:flex;flex-direction:column;gap:6px}.dev-travel-point strong{font-size:13px}.dev-travel-point small{font:11px/1.3 Arial,sans-serif;color:#9bac91}
+.dev-travel-symbol{font:bold 22px Consolas,monospace;color:#a8ed7f;border:1px solid #57764c;min-width:42px;height:42px;display:grid;place-items:center}
+.dev-travel-boss{grid-column:1/-1;background:#302126;border-color:#b88483}.dev-travel-boss .dev-travel-symbol{color:#ffc4b0;border-color:#b88483}.dev-travel-boss:hover{background:#4c2935;border-color:#e5bd9e}
+.dev-travel-footer{margin-top:14px;border-top:1px solid #577350;padding-top:12px}.dev-travel-warning{font:11px/1.5 Consolas,monospace;color:#f1cc8f;margin-bottom:13px}
+.dev-travel-actions{justify-content:flex-end;flex-wrap:wrap}
+.dev-travel-actions button{background:#254a30;border:1px solid #84b86a;color:#e2f7d9;padding:10px 13px;cursor:pointer;font:700 12px Consolas,monospace}
+.dev-travel-actions button:disabled{opacity:.38;cursor:not-allowed}.dev-travel-actions button:hover:not(:disabled){background:#3c6340}
+#devTravelBadge{position:fixed;z-index:20;right:12px;bottom:12px;padding:8px 12px;background:#202817;border:1px solid #d4c478;color:#e9e0a0;font:bold 11px Consolas,monospace;pointer-events:none}
+@media(max-width:620px){.dev-travel-window{padding:14px}.dev-travel-header h2{font-size:20px}.dev-travel-zones{grid-template-columns:1fr}.dev-travel-zone{min-height:42px}.dev-travel-points{grid-template-columns:1fr}.dev-travel-boss{grid-column:auto}.dev-travel-point{min-height:59px}}

@@ -1,0 +1,42 @@
+{
+  "world": {
+    "town": [
+      "assets/town-1.webp",
+      "assets/town-2.webp",
+      "assets/town-3.webp",
+      "assets/town-4.webp"
+    ],
+    "desert": [
+      "assets/desert-1.webp",
+      "assets/desert-2.webp",
+      "assets/desert-3.webp"
+    ],
+    "cave": [
+      "assets/cave-1.webp",
+      "assets/cave-2.webp",
+      "assets/cave-3.webp"
+    ]
+  },
+  "robot": {
+    "melee-recruit": "assets/robot-0.webp",
+    "melee-elite": "assets/robot-1.webp",
+    "melee-crystal": "assets/robot-2.webp",
+    "ranged-recruit": "assets/robot-3.webp",
+    "ranged-elite": "assets/robot-4.webp",
+    "ranged-crystal": "assets/robot-5.webp",
+    "hybrid-recruit": "assets/robot-6.webp",
+    "hybrid-elite": "assets/robot-7.webp",
+    "hybrid-crystal": "assets/robot-8.webp"
+  },
+  "alpha": {
+    "idle": "assets/alpha-0.webp",
+    "pounce": "assets/alpha-1.webp",
+    "hurt": "assets/alpha-2.webp",
+    "run": "assets/alpha-3.webp",
+    "dash": "assets/alpha-4.webp",
+    "howl": "assets/alpha-5.webp",
+    "portrait": "assets/portrait.webp",
+    "portrait-alt": "assets/portrait-alt.webp"
+  },
+  "worm": "assets/worm.webp"
+}

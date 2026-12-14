@@ -1,0 +1,37 @@
+BEN 10 · V46 · PANEL DE DESARROLLO F1
+===================================
+
+NOVEDAD
+- Pulsa F1 durante la partida para abrir «Salto de zonas».
+- Elige una zona del MUNDO ACTUAL y luego:
+  * Inicio del sector
+  * Primera zona
+  * Mitad del mapa
+  * Último combate
+  * Salida / siguiente puerta
+  * Probar jefe final (solo en última zona)
+- Los encuentros anteriores al destino se marcan como superados temporalmente.
+- No recibes EXP, ADN ni recompensas por saltar.
+- F9 mantiene el panel original para añadir puntos de habilidades.
+
+IMPORTANTE · GUARDADO SEGURO
+- En cuanto saltas, entras al MODO PRUEBAS.
+- El progreso del modo pruebas NO reemplaza tu ranura guardada.
+- Para regresar exactamente a tu partida: F1 -> «Volver a mi partida guardada».
+- Puedes cerrar F1 con Esc o pulsando F1 de nuevo.
+- No uses el panel mientras estés en la pantalla inicial, cómic o selector de villanos.
+
+INSTALACIÓN EN WINDOWS
+- Descomprime la carpeta completa.
+- Ejecuta JUGAR_V46_WINDOWS.bat.
+- Si ya habías instalado la V45, solo añadirá el panel F1.
+- Si tienes solo la V44, primero incorporará el Mundo 3.
+- Si no hay carpeta del juego, el instalador intenta descargar el repositorio del usuario.
+
+INSTALACIÓN CON PYTHON
+  python INSTALAR_V46.py "C:\\ruta\\BEN10PROJECT-main"
+
+ESTADO DE VALIDACIÓN
+- Sintaxis JS y Python comprobada.
+- Pruebas unitarias de puntos de salto y modo sin guardado incluidas.
+- Se requiere el juego original V44 completo para probar la campaña visualmente.

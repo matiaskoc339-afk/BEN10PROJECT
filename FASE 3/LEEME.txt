@@ -1,0 +1,40 @@
+BEN 10: OMNITRIX FRAGMENTADO - DEMO PC V44
+
+Extrae toda la carpeta y abre index.html en Chrome o Edge. Conserva las subcarpetas junto al HTML: contienen los mapas, sprites y sonidos. No requiere instalar el juego.
+
+INICIO Y GUARDADO
+Elige uno de los tres espacios. El juego guarda las mejoras, los ADN y los puntos de control en el navegador. P permite pausar, guardar y volver al inicio. Usa el mismo navegador y ubicación para continuar la partida.
+
+CONTROLES NORMALES
+- WASD o flechas: moverse por el escenario.
+- Click izquierdo: ataque leve.
+- Click derecho: fuerte/especial, según el alien.
+- Espacio: dash.
+- R: abrir el Omnitrix. 1: Cuatro Brazos; 2: Fuego; 4: Diamante; 6: Fantasmático, después de conseguir sus ADN.
+- T o centro del Omnitrix: volver a Ben.
+- K: arbol de habilidades de tus aliens.
+- F: técnica desbloqueada del alien.
+- E o Enter: entrar cuando estes cerca de una puerta o espejo de salida.
+- P: pausa y guardado.
+- M: silenciar o activar el sonido. El botón Sonido permite ajustar el volumen.
+
+ELIGE A TU SIGUIENTE RIVAL
+Tras derrotar al Rey Eterno, pulsa Continuar en la recompensa de Diamante para abrir el selector. Si eliges Probar a Diamante, la salida del laboratorio también permite abrirlo después.
+
+Elige a Zombozo. Llegarás a la entrada caminable de su circo: acércate a la puerta y pulsa E/Enter o el botón para entrar. Hay tres actos con oleadas de enemigos. El primer coloso aparece como minijefe; los siguientes son enemigos normales. Las variantes locas aparecen más adelante.
+
+Las bombas explosivas hacen daño de area. El acido quita vida poco a poco, pero no mata por si solo. El confeti no daña a Ben y puede curar a los payasos cercanos.
+
+RUTA CRISTAL
+Los espejos conectan los tres actos mediante dos secciones de plataformas. Dentro solo puedes usar a Ben.
+- A/D o flechas izquierda/derecha: moverse.
+- Espacio, W o flecha arriba: saltar. Suelta antes la tecla para un salto más corto.
+- P: pausa y guardado.
+- Toca el espejo final sobre su plataforma para salir al siguiente acto.
+
+Hay fosos, trampas y un punto de control. La segunda ruta añade más peligros y una plataforma móvil. Caer en un foso hace daño y te devuelve al punto de control. Perder toda la vida permite reintentar desde allí. La vida restante se conserva al regresar al mundo normal.
+
+ALCANCE DE ESTA VERSION
+Incluye el recorrido de los Caballeros Eternos y su Rey, el selector de villanos, tres actos del circo, dos rutas de espejos y el combate de Zombozo. Tras recoger su ADN puedes volver al selector. La ruta del villano final sigue reservada para las próximas historias.
+
+ZOMBOZO: al final del tercer acto, tras el último combate. Vence a sus secuaces y sus tres fases. Rompe la caja sorpresa antes de que explote. Tras su caída, acércate al ADN para recuperar a Fantasmático (R → 6). El jefe y el ADN pendiente de recoger tienen punto de control.

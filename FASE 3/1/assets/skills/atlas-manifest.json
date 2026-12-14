@@ -1,0 +1,1543 @@
+[
+  {
+    "form": "four-arms",
+    "skill": "f",
+    "file": "four-arms-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1794,
+    "height": 669,
+    "sha256": "d70643b330d68aea78447be1d263533fc12bda8ea192ad54e8249955531cbedc",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "four-arms",
+    "skill": "c0",
+    "file": "four-arms-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1854,
+    "height": 744,
+    "sha256": "06a1d92299ce468e3d4e2a5eeed542deffddc8c754bf39df6a90a051938def88",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "four-arms",
+    "skill": "c1",
+    "file": "four-arms-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1458,
+    "height": 759,
+    "sha256": "9a6f15c18bc0550db3459a5a987b0be15128be065de11f3785edb9ef0261a2a2",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "four-arms",
+    "skill": "c2",
+    "file": "four-arms-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1626,
+    "height": 756,
+    "sha256": "0ef8888b460aab94b3d5007db25b452936ce6c4fbc5efb22cdcfc78b9468c862",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "four-arms",
+    "skill": "c3",
+    "file": "four-arms-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1710,
+    "height": 774,
+    "sha256": "26f251ca3d37163fc4b8c38cea14e738a69c74e2dfe5101bd1cd36cc8b09c471",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "four-arms",
+    "skill": "c4",
+    "file": "four-arms-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1704,
+    "height": 762,
+    "sha256": "469af607cc40a4aa2dd9f358875159ad88d0858789b609aab2a94103f562d762",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "four-arms",
+    "skill": "c5",
+    "file": "four-arms-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1578,
+    "height": 762,
+    "sha256": "b7e77e1f8286535070230ff06b1e8d15bd018dfaa181534a82d1b143674201fc",
+    "sourceSheets": [
+      "source-v33/four-arms-down.png",
+      "source-v33/four-arms-up.png",
+      "source-v33/four-arms-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "f",
+    "file": "heatblast-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1302,
+    "height": 588,
+    "sha256": "5e45431c339fa8d306f90043212cc1031df96c5068e202815f96d56b4bf5a234",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "c0",
+    "file": "heatblast-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1086,
+    "height": 576,
+    "sha256": "1e70b9025377255e47bfc66ae57a503be561feb0aea2a16dc9c3d026e517ec5d",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "c1",
+    "file": "heatblast-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 924,
+    "height": 669,
+    "sha256": "8358a7907dcb410b16470f0a0c59ad2816578a9207518850c2e7c8908fda41cb",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "c2",
+    "file": "heatblast-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1578,
+    "height": 621,
+    "sha256": "d92dee7fb13a3968cc3470b70823499c8b5f058333eb6c80c82f7edcb4f4ef10",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "c3",
+    "file": "heatblast-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1668,
+    "height": 669,
+    "sha256": "32b79e6092d2fcab1c3249f4bc7376009a4d2c1c83bc5a00cebd9cecb2288986",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "c4",
+    "file": "heatblast-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1182,
+    "height": 711,
+    "sha256": "29731aba00dd6c40d1fe3fb3e9de86e4bc5fa30b141e7b305f4101fb3fd5032b",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "heatblast",
+    "skill": "c5",
+    "file": "heatblast-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1848,
+    "height": 597,
+    "sha256": "8f20e8e43e4fec54db81d42b6beaca1af9eb1578165121deffffe281029d9082",
+    "sourceSheets": [
+      "source-v33/heatblast-down.png",
+      "source-v33/heatblast-up.png",
+      "source-v33/heatblast-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "f",
+    "file": "xlr8-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1584,
+    "height": 666,
+    "sha256": "75d78f7c97fbd911d5ca05d99e95d7d9067552486c0f085778f26d5da5b62e75",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "c0",
+    "file": "xlr8-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1542,
+    "height": 816,
+    "sha256": "e8dc527821474de413fcce03dc3b6582f86085232cfdfba041abb134b0e70184",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "c1",
+    "file": "xlr8-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1488,
+    "height": 801,
+    "sha256": "049a35fb7c26f8b558970ac8a36eff68d93bab8ed3ee62c7d72d769e9c449bd0",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "c2",
+    "file": "xlr8-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1644,
+    "height": 831,
+    "sha256": "1c1f4407708b403818b6c33a5cea1cf9b497a23a340ec50aa017e180566b416a",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "c3",
+    "file": "xlr8-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1464,
+    "height": 837,
+    "sha256": "259802cf994c8132a31c7b6c25832a891f1a71f7247f696bfb708d75548d2e20",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "c4",
+    "file": "xlr8-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1608,
+    "height": 843,
+    "sha256": "0f624d7197e292e7e3dd82ad3955cb5791b86e603b16ba4db096f8377cc9c9d1",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "xlr8",
+    "skill": "c5",
+    "file": "xlr8-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1452,
+    "height": 615,
+    "sha256": "963b6ca0950378dee394629fa54fdb07015616f135c8660182cb95bdd4bbdc4f",
+    "sourceSheets": [
+      "source-v33/xlr8-down.png",
+      "source-v33/xlr8-up.png",
+      "source-v33/xlr8-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "f",
+    "file": "diamondhead-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1134,
+    "height": 573,
+    "sha256": "46f4f5db38e3c070d77fb109f4a0a002186b9c097a2b2b3fd6c920bbc8aa99b1",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "c0",
+    "file": "diamondhead-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1464,
+    "height": 630,
+    "sha256": "ef6d473a9266661274654f89c627ba1d47cd842178dd3dc83f0ba5789186c08a",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "c1",
+    "file": "diamondhead-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1476,
+    "height": 576,
+    "sha256": "f8fb61880dc234e82f805dddddacca2634f41c1a7a19f68acc0b92fe7c5314d4",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "c2",
+    "file": "diamondhead-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1344,
+    "height": 585,
+    "sha256": "bef380c62214bc6b93d55806c51ea994880ede4c1626a3b7bb6915e5db0eb0b3",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "c3",
+    "file": "diamondhead-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1398,
+    "height": 549,
+    "sha256": "a9cd9ed29964e5f6ad26f7934b5e5acd3a4e684609b78bdbb10c106d24dfd2df",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "c4",
+    "file": "diamondhead-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1788,
+    "height": 594,
+    "sha256": "07b9d522fd8e0418a118f33c2594006b4114bb4517dca550d0957ea59c240f21",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "diamondhead",
+    "skill": "c5",
+    "file": "diamondhead-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1512,
+    "height": 585,
+    "sha256": "c9bb2aedd191aa618f0c30854f8bd07d688440c89c38113ef64cac0e4539a38b",
+    "sourceSheets": [
+      "source-v33/diamondhead-down.png",
+      "source-v33/diamondhead-up.png",
+      "source-v33/diamondhead-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "f",
+    "file": "cannonbolt-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1704,
+    "height": 660,
+    "sha256": "5c73a0d0205be07bd5a2014ca442073ec85cd967eeaf1dcde9693de30b391b7f",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "c0",
+    "file": "cannonbolt-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1698,
+    "height": 966,
+    "sha256": "f382cb1d891d3b543efa73e4e761df7cf4f905bb1b1dac1c8be5e85057fcde7b",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "c1",
+    "file": "cannonbolt-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 2232,
+    "height": 777,
+    "sha256": "bbde9d666f3cb0761ef2a4b49482632b3419e495d8bdce2d7f4493c8facc2e79",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "c2",
+    "file": "cannonbolt-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1968,
+    "height": 786,
+    "sha256": "d22989a807596f50e0c088a71830c5b777472c602c4d48c4bd7cc82ab1c8c3df",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "c3",
+    "file": "cannonbolt-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1914,
+    "height": 759,
+    "sha256": "11484ef2ebd48d20662a6c889658b113f10f1c1b031ea7583d61c40aac7ac05a",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "c4",
+    "file": "cannonbolt-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1764,
+    "height": 795,
+    "sha256": "1143a4fdffd92b140a5d59a61eb9fcc2b03784d961082f8fde85f1a521ff2162",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "cannonbolt",
+    "skill": "c5",
+    "file": "cannonbolt-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 2046,
+    "height": 825,
+    "sha256": "66b8decaaa22e44912ecef8c2fe80e360a95025dfaf4223da3102cca68cdf438",
+    "sourceSheets": [
+      "source-v33/cannonbolt-down.png",
+      "source-v33/cannonbolt-up.png",
+      "source-v33/cannonbolt-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "f",
+    "file": "ghostfreak-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1182,
+    "height": 612,
+    "sha256": "b1e8cbd2be600f7a2154b09781aeae77e1604aa0bf78c273c575df40f27eae9b",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "c0",
+    "file": "ghostfreak-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1458,
+    "height": 618,
+    "sha256": "81830fbd550790bf4c556a6df6d4dde70ed7d4814dc775a0a28f933e4edb26df",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "c1",
+    "file": "ghostfreak-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1344,
+    "height": 597,
+    "sha256": "d0f10f90d09c80544261cd8ea833751d8b32ceb4f9e2756f654d377dc4c6496f",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "c2",
+    "file": "ghostfreak-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1536,
+    "height": 645,
+    "sha256": "b06cc2c9ac581c04dbe94e2ae92bc302938569f4f6bb5e911a0451e4aaf89c02",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "c3",
+    "file": "ghostfreak-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 2364,
+    "height": 597,
+    "sha256": "bf55f81116ff3b1c817ce5f3f6e5c6be8f239f2bb220bc2718f7f27f80da8c18",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "c4",
+    "file": "ghostfreak-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 966,
+    "height": 558,
+    "sha256": "5bcb98208362824c5af098c513f04d0ec8199559f9add606f781d25f692524d8",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "ghostfreak",
+    "skill": "c5",
+    "file": "ghostfreak-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 2316,
+    "height": 648,
+    "sha256": "517d609740b71d6f7c8ae970e0c70f820db804e9d0ea2f880c83318677266996",
+    "sourceSheets": [
+      "source-v33/ghostfreak-down.png",
+      "source-v33/ghostfreak-up.png",
+      "source-v33/ghostfreak-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "f",
+    "file": "stinkfly-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1752,
+    "height": 648,
+    "sha256": "223f193f210d9aa964a640c98ea6a09b5814e083c33b4b3554a49236eb3d3c56",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "c0",
+    "file": "stinkfly-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1410,
+    "height": 621,
+    "sha256": "9cda5a70752ee1813a1cde70c130d571a1910fcc5e8b654531730222aa46ea1b",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "c1",
+    "file": "stinkfly-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1488,
+    "height": 648,
+    "sha256": "20e78b2725b1c2ccdbb14df22133313fc298ccfd5da0649d4a72818f6c29a7ef",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "c2",
+    "file": "stinkfly-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1584,
+    "height": 615,
+    "sha256": "2d2278dc8758ce1b84306ea0faeae0e676ecac4342d282878b011e9f4af3f67e",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "c3",
+    "file": "stinkfly-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1614,
+    "height": 684,
+    "sha256": "0d25d72119f4caf533dd8251455318939718a6fcc52c4c8e3cb4036aed24ec67",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "c4",
+    "file": "stinkfly-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1476,
+    "height": 732,
+    "sha256": "f8e19b27b5acdb954a26c30ff3442367bafe635c0e223c4013aa38ab2d7468b6",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "stinkfly",
+    "skill": "c5",
+    "file": "stinkfly-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1356,
+    "height": 810,
+    "sha256": "93645daa06cf6058432f4e89b431f91a79ed89ea23ee708733e8e20519b35870",
+    "sourceSheets": [
+      "source-v33/stinkfly-down.png",
+      "source-v33/stinkfly-up.png",
+      "source-v33/stinkfly-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "f",
+    "file": "wildvine-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1494,
+    "height": 591,
+    "sha256": "65da12557aaa72e2aa807991ddc015dbf3dc77c51cc70e21b79d96b16187a878",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "c0",
+    "file": "wildvine-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1602,
+    "height": 603,
+    "sha256": "2f463d44bc3bf6d66fabddd7e90d22b5d2837c6517181822a50a65c26e49b0bf",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "c1",
+    "file": "wildvine-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1620,
+    "height": 582,
+    "sha256": "48b6646b9c4089d745144ae5b0008ee914bbcb6f7b1a358436fee25eea56e650",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "c2",
+    "file": "wildvine-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1434,
+    "height": 567,
+    "sha256": "88ffc6370589c4ce5a9b7d69b8bdea374cac876cb6a8941b80d372c2c06de1f3",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "c3",
+    "file": "wildvine-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1632,
+    "height": 543,
+    "sha256": "5a5a4a397a76923617565e9f6a576e6e92f4b2b45bac5f892d98ce701a6c451f",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "c4",
+    "file": "wildvine-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1524,
+    "height": 558,
+    "sha256": "5ca2228fc328d8b11b92b3d920dc94b8fa6d058210c965e00492f1a4df82332f",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "wildvine",
+    "skill": "c5",
+    "file": "wildvine-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1632,
+    "height": 546,
+    "sha256": "8880122d3e149462114d8ebc62be35ed1b3aab282f248f5705efa06c6a8c7f65",
+    "sourceSheets": [
+      "source-v33/wildvine-down.png",
+      "source-v33/wildvine-up.png",
+      "source-v33/wildvine-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "f",
+    "file": "blitzwolfer-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1524,
+    "height": 681,
+    "sha256": "11c8d450a4f05f7cbf41a26fcdb3c19a82965bfeedec6fed4d2a6358e40b4362",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "c0",
+    "file": "blitzwolfer-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1446,
+    "height": 693,
+    "sha256": "6295123732ccfac63c2f43132ba29895f9b04810cde9d789df167bbdb0dcd97c",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "c1",
+    "file": "blitzwolfer-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1404,
+    "height": 696,
+    "sha256": "25af1d2ff0753f0441d7344c27f361d25c8d0a712fa1652204e7618bcd336a51",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "c2",
+    "file": "blitzwolfer-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1722,
+    "height": 726,
+    "sha256": "c6a1a939f62487e3735f956234fe113a40643421a2a363e419c2d77d63501ecb",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "c3",
+    "file": "blitzwolfer-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1680,
+    "height": 702,
+    "sha256": "f121c3c730e992fbc63381aa5bf59f9de4d02a27f0692b9eaf4b96c980d94b87",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "c4",
+    "file": "blitzwolfer-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1518,
+    "height": 699,
+    "sha256": "abfac575eabf6c9f854c7ec84ebf5b1c097e44fd978f2f215762b4bb5dcc881b",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "blitzwolfer",
+    "skill": "c5",
+    "file": "blitzwolfer-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1644,
+    "height": 642,
+    "sha256": "d402ba03ecb61d9b04e2e50f3183795224c3ea6df81d388100d2f960cd7c68fd",
+    "sourceSheets": [
+      "source-v33/blitzwolfer-down.png",
+      "source-v33/blitzwolfer-up.png",
+      "source-v33/blitzwolfer-right.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "f",
+    "file": "upgrade-f.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1470,
+    "height": 651,
+    "sha256": "800dd5afb3e53420b93e1b793bc0301a3f4f5fa8b2902ded44c182474fc42e42",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "c0",
+    "file": "upgrade-c0.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1644,
+    "height": 726,
+    "sha256": "ed831f8fe3b731b3a11b63a2a6f8dc9dc371af116095506305e56ed451ffacf3",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "c1",
+    "file": "upgrade-c1.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1428,
+    "height": 723,
+    "sha256": "2b67711b70eda9c4ed35e369712f0621cf189a48a050ffd6bcf4efdce993ddbe",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "c2",
+    "file": "upgrade-c2.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1614,
+    "height": 645,
+    "sha256": "faf9a13c8c4ad18834a5a94b3700dcd9d6469c9d60ecb8fdc4d87a74cf03103c",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png",
+      "source-v33/upgrade-cannon-up.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "c3",
+    "file": "upgrade-c3.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1674,
+    "height": 633,
+    "sha256": "7361b29d995b6444f03220cf4780a4219df18a420fdade5070e4183cab72f291",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "c4",
+    "file": "upgrade-c4.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1566,
+    "height": 687,
+    "sha256": "b3a2295dd9dfb1ef82826db551c9e01129cc03bfd8db7835ef533c7bea0e78ea",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png"
+    ]
+  },
+  {
+    "form": "upgrade",
+    "skill": "c5",
+    "file": "upgrade-c5.png",
+    "artVersion": 33,
+    "frames": 18,
+    "drawnKeyPoses": 18,
+    "views": [
+      "down",
+      "up",
+      "right"
+    ],
+    "mirroredView": "left",
+    "width": 1428,
+    "height": 654,
+    "sha256": "a52c58706a6fcf2f29234c4637e2a3001d263a740133b7c144e8edc06b147d1d",
+    "sourceSheets": [
+      "source-v33/upgrade-down.png",
+      "source-v33/upgrade-up.png",
+      "source-v33/upgrade-right.png"
+    ]
+  }
+]

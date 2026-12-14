@@ -1,0 +1,47 @@
+BEN 10: OMNITRIX FRAGMENTADO · V46: MUNDO DEL ALFA + PANEL F1
+===========================================================
+
+PAQUETE DE INTEGRACIÓN PARA BEN10PROJECT V44
+Este ZIP no contiene una segunda copia del juego completo. Contiene el mundo del
+Alfa (V45), todos sus recursos y la mejora V46 del panel de desarrollador.
+
+PARA JUGAR EN WINDOWS
+1. Descomprime este paquete sin cambiar las subcarpetas.
+2. Ejecuta JUGAR_V46_WINDOWS.bat.
+3. Si detecta BEN10PROJECT-main junto al instalador, lo reutiliza.
+4. Si solo tienes el repositorio V44, añadirá primero el Mundo del Alfa.
+5. Si el repositorio no está descargado, intentará obtenerlo desde GitHub.
+6. Al terminar se abre index.html con las fases de la campaña intactas.
+
+NUEVO PANEL F1: «SALTAR A ZONA»
+- F1 abre y cierra el panel de desarrollador durante cualquier nivel jugable.
+- Elige un sector de tu mundo actual (Eternos, Circo o Desierto del Alfa).
+- Elige inicio, primera zona, mitad, último combate, salida o jefe final.
+- Al saltar, los combates anteriores se consideran completados SOLO en pruebas.
+- Los saltos no regalan experiencia, ADN ni victorias.
+- MODO PRUEBAS: no sobrescribe tu ranura original, incluso si derrotas al jefe.
+- Para restaurar tu posición/avance real: F1 -> Volver a mi partida guardada.
+- F9 continúa abriendo el panel original para añadir puntos de habilidad.
+
+MUNDO 3 · EL AULLIDO DEL DESIERTO
+- Pueblo fronterizo con robots físicos, a distancia y mixtos de Vilgax.
+- Desierto central con gusanos invulnerables que atacan periódicamente.
+- Cueva final con robots más fuertes y el jefe Blitzwolfer Alfa.
+- Tres fases del jefe: flanqueo, aullido sónico y furia veloz.
+- Al vencerlo y recoger ADN: desbloqueo de Blitzwolfer en el Omnitrix.
+- Transiciones de escenario con E/Enter; estado guardado por ranura.
+
+INSTALACIÓN ALTERNATIVA CON PYTHON
+  python INSTALAR_V46.py RUTA_A_LA_CARPETA_BEN10PROJECT-main
+
+IMPORTANTE
+- Conserva las subcarpetas del juego original y la carpeta desierto-blitz.
+- El instalador hace copias del HTML original antes de modificarlo.
+- La versión base del repositorio requerida es 0.44.x.
+- Si ya instalaste V45, esta edición solo incorpora la interfaz F1.
+- Si tu juego es de una versión posterior, revisa compatibilidad antes de instalar.
+- No se ha cambiado tu repositorio GitHub: este es un instalador local.
+- Las pruebas disponibles verifican la lógica y la instalación; no se ha recorrido
+  toda la campaña en un navegador sobre una copia íntegra del repositorio V44.
+
+FUENTE: https://github.com/matiaskoc339-afk/BEN10PROJECT

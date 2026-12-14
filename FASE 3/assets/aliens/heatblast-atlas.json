@@ -1,0 +1,12 @@
+{
+  "cols": 8,
+  "rows": 32,
+  "cellWidth": 256,
+  "cellHeight": 188,
+  "anchorX": 128,
+  "anchorY": 176,
+  "bodyHeight": 160,
+  "resolutionScale": 2,
+  "quality": "HD",
+  "registration": "pelvis-for-motion-chest-for-guard"
+}

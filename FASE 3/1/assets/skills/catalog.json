@@ -1,0 +1,2862 @@
+[
+  {
+    "id": "four-arms",
+    "name": "Cuatro Brazos",
+    "subtitle": "FUERZA TETRAMAND",
+    "color": "#f18461",
+    "branches": [
+      "Lucha libre",
+      "Cuatro puños",
+      "Coloso"
+    ],
+    "start": [
+      0.55,
+      0.46,
+      0.36
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Seísmo tetramand",
+        "motion": "slam",
+        "style": "quake",
+        "contacts": [
+          0.56
+        ],
+        "damage": 70,
+        "reach": 170,
+        "move": 0,
+        "duration": 1.12,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Aplaude con los dos pares de manos. Conserva la onda de choque circular del seísmo.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 299,
+          "cellHeight": 223,
+          "anchorX": 132,
+          "anchorY": 203,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Codazo del luchador",
+        "motion": "elbow",
+        "style": "lunge",
+        "contacts": [
+          0.59
+        ],
+        "damage": 48,
+        "reach": 105,
+        "move": 115,
+        "duration": 1.5,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Salta como un luchador y cae con el codo por delante.",
+        "previewHeight": 145,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 309,
+          "cellHeight": 248,
+          "anchorX": 120,
+          "anchorY": 215,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.12,
+          0.24,
+          0.52,
+          0.64,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Doble uppercut",
+        "motion": "upper",
+        "style": "melee",
+        "contacts": [
+          0.4,
+          0.64
+        ],
+        "damage": 25,
+        "reach": 112,
+        "move": 35,
+        "duration": 1.35,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Dos uppercuts alternos desde los hombros; el par inferior mantiene la guardia.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 243,
+          "cellHeight": 253,
+          "anchorX": 120,
+          "anchorY": 237,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Aplauso de choque",
+        "motion": "clap",
+        "style": "wave",
+        "contacts": [
+          0.56
+        ],
+        "damage": 48,
+        "reach": 235,
+        "move": 0,
+        "duration": 1.25,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Abre los cuatro brazos y junta ambos pares hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 271,
+          "cellHeight": 252,
+          "anchorX": 127,
+          "anchorY": 238,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Roca al hombro",
+        "motion": "throw",
+        "style": "rock",
+        "contacts": [
+          0.74
+        ],
+        "damage": 57,
+        "reach": 360,
+        "move": 0,
+        "duration": 1.7,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Recoge del suelo una roca enorme, la carga al hombro y la lanza.",
+        "previewHeight": 149,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 285,
+          "cellHeight": 258,
+          "anchorX": 120,
+          "anchorY": 241,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Presa y estrellón",
+        "motion": "grab",
+        "style": "grab",
+        "contacts": [
+          0.75
+        ],
+        "damage": 65,
+        "reach": 155,
+        "move": 0,
+        "duration": 1.6,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Agarra al rival de enfrente, lo levanta y lo estrella contra el suelo.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 284,
+          "cellHeight": 254,
+          "anchorX": 122,
+          "anchorY": 240,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Tornado de cuatro puños",
+        "motion": "spin",
+        "style": "spin",
+        "contacts": [
+          0.3,
+          0.45,
+          0.6,
+          0.75
+        ],
+        "damage": 21,
+        "reach": 140,
+        "move": 0,
+        "duration": 1.3,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Gira de verdad con los cuatro puños y golpea alrededor.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 263,
+          "cellHeight": 254,
+          "anchorX": 113,
+          "anchorY": 233,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Dedos de acero",
+        "Músculos de cantera",
+        "Puños de campeonato",
+        "Fuerza de los cuatro soles"
+      ],
+      [
+        "Paso del cuadrilátero",
+        "Equilibrio del luchador",
+        "Agilidad del coloso",
+        "Vértigo tetramand"
+      ],
+      [
+        "Guardia de cuatro codos",
+        "Piel endurecida",
+        "Resistencia de gladiador",
+        "Muralla de cuatro brazos"
+      ]
+    ]
+  },
+  {
+    "id": "heatblast",
+    "name": "Fuego",
+    "subtitle": "NÚCLEO PYRONITA",
+    "color": "#ffb34f",
+    "branches": [
+      "Puños de magma",
+      "Combustión",
+      "Propulsión"
+    ],
+    "start": [
+      0.51,
+      0.7,
+      0.34
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Anillo solar",
+        "motion": "flare",
+        "style": "burn",
+        "contacts": [
+          0.56
+        ],
+        "damage": 45,
+        "reach": 150,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Carga las llamas junto al cuerpo y estalla en un anillo solar.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 217,
+          "cellHeight": 196,
+          "anchorX": 105,
+          "anchorY": 178,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Gancho de magma",
+        "motion": "hook",
+        "style": "melee",
+        "contacts": [
+          0.56
+        ],
+        "damage": 38,
+        "reach": 115,
+        "move": 30,
+        "duration": 1.35,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Carga un puño enorme de magma. El impacto sacude la cámara y empuja al rival.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 181,
+          "cellHeight": 192,
+          "anchorX": 77,
+          "anchorY": 174,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Salto propulsado",
+        "motion": "jet",
+        "style": "meteor",
+        "contacts": [
+          0.4,
+          0.55,
+          0.7
+        ],
+        "damage": 20,
+        "reach": 80,
+        "move": 115,
+        "duration": 1.8,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Levanta el cuerpo con dos chorros hacia abajo, avanza y quema el suelo antes de aterrizar.",
+        "previewHeight": 147,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 154,
+          "cellHeight": 223,
+          "anchorX": 78,
+          "anchorY": 189,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Doble descarga",
+        "motion": "volley",
+        "style": "fire",
+        "contacts": [
+          0.4,
+          0.73
+        ],
+        "damage": 28,
+        "reach": 365,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Lanza dos grandes bolas de fuego, una con cada mano.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 263,
+          "cellHeight": 207,
+          "anchorX": 91,
+          "anchorY": 190,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Llamarada rasante",
+        "motion": "flame",
+        "style": "flame",
+        "contacts": [
+          0.44,
+          0.52,
+          0.6,
+          0.68
+        ],
+        "damage": 14,
+        "reach": 240,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Se agacha y apoya ambas palmas: las llamas recorren el suelo hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 278,
+          "cellHeight": 223,
+          "anchorX": 106,
+          "anchorY": 168,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Tornado ígneo",
+        "motion": "spin",
+        "style": "spin",
+        "contacts": [
+          0.35,
+          0.47,
+          0.59,
+          0.71
+        ],
+        "damage": 18,
+        "reach": 145,
+        "move": 0,
+        "duration": 1.6,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Prepara el giro y se convierte en un tornado de fuego.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 197,
+          "cellHeight": 237,
+          "anchorX": 94,
+          "anchorY": 169,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Erupción volcánica",
+        "motion": "root",
+        "style": "pillars",
+        "contacts": [
+          0.56
+        ],
+        "damage": 75,
+        "reach": 280,
+        "move": 0,
+        "duration": 1.65,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Dispara un rayo al suelo y hace surgir una gran erupción delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 308,
+          "cellHeight": 199,
+          "anchorX": 149,
+          "anchorY": 182,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Brazas del núcleo",
+        "Combustión de puños",
+        "Llama de mil grados",
+        "Núcleo estelar"
+      ],
+      [
+        "Salto con propulsión",
+        "Estela de plasma",
+        "Vuelo de ceniza",
+        "Velocidad de cometa"
+      ],
+      [
+        "Escudo de brasas",
+        "Piel de obsidiana",
+        "Manto volcánico",
+        "Corazón de magma"
+      ]
+    ]
+  },
+  {
+    "id": "xlr8",
+    "name": "XLR8",
+    "subtitle": "INERCIA KINECELERAN",
+    "color": "#76d9f4",
+    "branches": [
+      "Reflejos",
+      "Trazada azul",
+      "Inercia"
+    ],
+    "start": [
+      0.34,
+      0.82,
+      0.34
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Aceleración refleja",
+        "motion": "sprint",
+        "style": "rush",
+        "contacts": [
+          0.49
+        ],
+        "damage": 38,
+        "reach": 70,
+        "move": 245,
+        "duration": 1.05,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Toma impulso y embiste con el puño por delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 264,
+          "cellHeight": 222,
+          "anchorX": 103,
+          "anchorY": 199,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Patada de inercia",
+        "motion": "kick",
+        "style": "lunge",
+        "contacts": [
+          0.49
+        ],
+        "damage": 37,
+        "reach": 110,
+        "move": 240,
+        "duration": 0.95,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Carga y dispara una patada todavía más rápida.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 257,
+          "cellHeight": 272,
+          "anchorX": 110,
+          "anchorY": 248,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Zarpazos relámpago",
+        "motion": "flurry",
+        "style": "melee",
+        "contacts": [
+          0.3,
+          0.44,
+          0.59,
+          0.73
+        ],
+        "damage": 12,
+        "reach": 155,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Fija al rival de enfrente y lo golpea desde varios ángulos entre retiradas veloces.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 248,
+          "cellHeight": 267,
+          "anchorX": 95,
+          "anchorY": 244,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Derrape cortante",
+        "motion": "drift",
+        "style": "lunge",
+        "contacts": [
+          0.54
+        ],
+        "damage": 42,
+        "reach": 120,
+        "move": 165,
+        "duration": 1.15,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Derrapa sobre sus ruedas con la pierna y la cola contrapesando el cuerpo.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 274,
+          "cellHeight": 277,
+          "anchorX": 148,
+          "anchorY": 258,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Órbita azul",
+        "motion": "orbit",
+        "style": "orbit",
+        "contacts": [
+          0.56
+        ],
+        "damage": 50,
+        "reach": 90,
+        "move": 140,
+        "duration": 1.35,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Completa una sola órbita. Cada enemigo recibe un impacto por pasada.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 244,
+          "cellHeight": 279,
+          "anchorX": 98,
+          "anchorY": 257,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Corte de viento",
+        "motion": "windKick",
+        "style": "wave",
+        "contacts": [
+          0.56
+        ],
+        "damage": 42,
+        "reach": 280,
+        "move": 0,
+        "duration": 1.2,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Una patada rapidísima lanza un corte de viento a distancia.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 268,
+          "cellHeight": 281,
+          "anchorX": 100,
+          "anchorY": 257,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Ruta de espejos",
+        "motion": "mirrorRush",
+        "style": "zigzag",
+        "contacts": [
+          0.3,
+          0.51,
+          0.72
+        ],
+        "damage": 24,
+        "reach": 75,
+        "move": 220,
+        "duration": 1.3,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Tres cambios rápidos de dirección con zarpazos en el recorrido.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 242,
+          "cellHeight": 205,
+          "anchorX": 105,
+          "anchorY": 180,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Garra de impacto",
+        "Corte aerodinámico",
+        "Golpe sin freno",
+        "Impacto mach"
+      ],
+      [
+        "Tracción de talones",
+        "Pies de relámpago",
+        "Reflejos imposibles",
+        "Hipersalto temporal"
+      ],
+      [
+        "Frenado de precisión",
+        "Armadura cinética",
+        "Escamas de carrera",
+        "Coraza de inercia"
+      ]
+    ]
+  },
+  {
+    "id": "diamondhead",
+    "name": "Diamante",
+    "subtitle": "FORJA PETROSAPIEN",
+    "color": "#92e4c4",
+    "branches": [
+      "Aristas",
+      "Geodas",
+      "Resonancia"
+    ],
+    "start": [
+      0.47,
+      0.38,
+      0.64
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Barrera de cuarzo",
+        "motion": "guard",
+        "style": "barrier",
+        "contacts": [
+          0.4
+        ],
+        "damage": 0,
+        "reach": 0,
+        "move": 0,
+        "duration": 1.25,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Endurece su cuerpo con cuarzo durante tres segundos. Es defensiva y no inflige daño.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 189,
+          "cellHeight": 191,
+          "anchorX": 94,
+          "anchorY": 174,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Cuchilla ascendente",
+        "motion": "blade",
+        "style": "melee",
+        "contacts": [
+          0.56
+        ],
+        "damage": 47,
+        "reach": 150,
+        "move": 0,
+        "duration": 1.35,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Apunta al suelo y hace surgir una cuchilla de cristal delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 244,
+          "cellHeight": 210,
+          "anchorX": 99,
+          "anchorY": 185,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Lanzas gemelas",
+        "motion": "volley",
+        "style": "melee",
+        "contacts": [
+          0.4,
+          0.65
+        ],
+        "damage": 30,
+        "reach": 145,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Moldea ambos brazos como lanzas y corta en X a corta distancia.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 246,
+          "cellHeight": 192,
+          "anchorX": 115,
+          "anchorY": 169,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Pisotón de geoda",
+        "motion": "stomp",
+        "style": "pillars",
+        "contacts": [
+          0.56,
+          0.66,
+          0.76
+        ],
+        "damage": 26,
+        "reach": 260,
+        "move": 0,
+        "duration": 1.35,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Un pisotón hace crecer geodas hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 224,
+          "cellHeight": 195,
+          "anchorX": 118,
+          "anchorY": 176,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Prisión facetada",
+        "motion": "cage",
+        "style": "prison",
+        "contacts": [
+          0.56
+        ],
+        "damage": 42,
+        "reach": 220,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Dirige los cristales para encerrar al rival que tiene enfrente.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 233,
+          "cellHeight": 183,
+          "anchorX": 123,
+          "anchorY": 167,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Abanico de astillas",
+        "motion": "fan",
+        "style": "fan",
+        "contacts": [
+          0.56
+        ],
+        "damage": 19,
+        "reach": 240,
+        "move": 0,
+        "duration": 1.45,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Apunta al suelo y levanta un abanico de astillas, sin dispararlas desde los brazos.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 298,
+          "cellHeight": 198,
+          "anchorX": 133,
+          "anchorY": 165,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Catedral cristalina",
+        "motion": "root",
+        "style": "pillars",
+        "contacts": [
+          0.44,
+          0.52,
+          0.6,
+          0.68,
+          0.76
+        ],
+        "damage": 23,
+        "reach": 320,
+        "move": 0,
+        "duration": 1.8,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Planta ambas palmas y levanta una secuencia de pilares enormes hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 252,
+          "cellHeight": 195,
+          "anchorX": 120,
+          "anchorY": 178,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Puntas de cuarzo",
+        "Filo facetado",
+        "Púas legendarias",
+        "Geoda destructora"
+      ],
+      [
+        "Desliz cristalino",
+        "Patines minerales",
+        "Paso prismático",
+        "Destello de gema"
+      ],
+      [
+        "Capa mineral",
+        "Escudo compacto",
+        "Coraza de diamante",
+        "Fortaleza prismática"
+      ]
+    ]
+  },
+  {
+    "id": "cannonbolt",
+    "name": "Cannonbolt",
+    "subtitle": "MASA ARBURIANA",
+    "color": "#f1cf73",
+    "branches": [
+      "Caparazón",
+      "Rebotes",
+      "Momento"
+    ],
+    "start": [
+      0.34,
+      0.38,
+      0.7
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Meteoro arburiano",
+        "motion": "ballJump",
+        "style": "meteor",
+        "contacts": [
+          0.7
+        ],
+        "damage": 65,
+        "reach": 165,
+        "move": 115,
+        "duration": 1.55,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Se hace bola, salta y cae con una compresión clara de la coraza.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 284,
+          "cellHeight": 220,
+          "anchorX": 136,
+          "anchorY": 187,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Rebote de hombro",
+        "motion": "bounce",
+        "style": "lunge",
+        "contacts": [
+          0.4,
+          0.62,
+          0.83
+        ],
+        "damage": 22,
+        "reach": 105,
+        "move": 0,
+        "duration": 1.8,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Rebota tres veces en el mismo sitio, dañando al aterrizar.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 283,
+          "cellHeight": 322,
+          "anchorX": 140,
+          "anchorY": 234,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.22,
+          0.36,
+          0.42,
+          0.56,
+          0.63,
+          0.77,
+          0.84,
+          0.94
+        ],
+        "frameMap": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          2,
+          4,
+          2,
+          5,
+          0
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Garra circular",
+        "motion": "hook",
+        "style": "melee",
+        "contacts": [
+          0.49,
+          0.65
+        ],
+        "damage": 24,
+        "reach": 120,
+        "move": 95,
+        "duration": 1.3,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Rueda hacia delante y se abre antes del contacto para golpear con las garras.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 372,
+          "cellHeight": 259,
+          "anchorX": 150,
+          "anchorY": 244,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Órbita de choque",
+        "motion": "ballOrbit",
+        "style": "orbit",
+        "contacts": [
+          0.66
+        ],
+        "damage": 66,
+        "reach": 105,
+        "move": 240,
+        "duration": 1.65,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Carga quieto hasta calentar la coraza y sale disparado con toda la potencia.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 328,
+          "cellHeight": 262,
+          "anchorX": 158,
+          "anchorY": 244,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Derrape blindado",
+        "motion": "brake",
+        "style": "lunge",
+        "contacts": [
+          0.4,
+          0.54,
+          0.68
+        ],
+        "damage": 21,
+        "reach": 125,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Revoluciona la coraza sin avanzar; la tierra que levanta golpea delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 319,
+          "cellHeight": 253,
+          "anchorX": 139,
+          "anchorY": 234,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Ida y vuelta",
+        "motion": "returnRoll",
+        "style": "return",
+        "contacts": [
+          0.34,
+          0.68
+        ],
+        "damage": 39,
+        "reach": 105,
+        "move": 220,
+        "duration": 1.35,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Embestida veloz de ida y vuelta, con un contacto en cada pasada.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 294,
+          "cellHeight": 265,
+          "anchorX": 145,
+          "anchorY": 209,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Caída del cometa",
+        "motion": "comet",
+        "style": "meteor",
+        "contacts": [
+          0.74
+        ],
+        "damage": 84,
+        "reach": 190,
+        "move": 90,
+        "duration": 2.0,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Encadena botes cada vez más altos y cae como un cometa en llamas.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 341,
+          "cellHeight": 275,
+          "anchorX": 141,
+          "anchorY": 185,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Peso de choque",
+        "Impacto rodante",
+        "Masa de meteorito",
+        "Choque planetario"
+      ],
+      [
+        "Rodamiento fino",
+        "Inercia orbital",
+        "Giro sin freno",
+        "Propulsión de cometa"
+      ],
+      [
+        "Placas compactas",
+        "Coraza cerrada",
+        "Blindaje ancestral",
+        "Muralla arburiana"
+      ]
+    ]
+  },
+  {
+    "id": "ghostfreak",
+    "name": "Fantasmático",
+    "subtitle": "VELO ECTONURITA",
+    "color": "#c2a8ec",
+    "branches": [
+      "Velo",
+      "Tentáculos",
+      "Terror"
+    ],
+    "start": [
+      0.34,
+      0.38,
+      0.34
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Eco espectral",
+        "motion": "unveil",
+        "style": "siphon",
+        "contacts": [
+          0.56
+        ],
+        "damage": 43,
+        "reach": 150,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Abre la piel y libera los tentáculos anillados del vientre.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 197,
+          "cellHeight": 204,
+          "anchorX": 94,
+          "anchorY": 167,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Garra del velo",
+        "motion": "phaseClaw",
+        "style": "melee",
+        "contacts": [
+          0.59,
+          0.73
+        ],
+        "damage": 22,
+        "reach": 135,
+        "move": 40,
+        "duration": 1.85,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Desaparece un segundo y reaparece con dos garras dentro de la misma técnica.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 243,
+          "cellHeight": 206,
+          "anchorX": 103,
+          "anchorY": 165,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Látigo ectoplásmico",
+        "motion": "tendril",
+        "style": "whip",
+        "contacts": [
+          0.56,
+          0.73
+        ],
+        "damage": 24,
+        "reach": 230,
+        "move": 0,
+        "duration": 1.55,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Abre su vientre y usa sus tentáculos como dos látigos hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 224,
+          "cellHeight": 199,
+          "anchorX": 84,
+          "anchorY": 165,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Abrazo del vacío",
+        "motion": "grab",
+        "style": "grab",
+        "contacts": [
+          0.75
+        ],
+        "damage": 59,
+        "reach": 155,
+        "move": 0,
+        "duration": 1.8,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Los tentáculos agarran al rival de enfrente, lo levantan y lo estampan.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 256,
+          "cellHeight": 215,
+          "anchorX": 123,
+          "anchorY": 181,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Aparición de sombra",
+        "motion": "appear",
+        "style": "lunge",
+        "contacts": [
+          0.52,
+          0.62,
+          0.72
+        ],
+        "damage": 21,
+        "reach": 135,
+        "move": 170,
+        "duration": 2.1,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Se hunde, avanza bajo el suelo y golpea con tentáculos enormes antes de reaparecer.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 394,
+          "cellHeight": 199,
+          "anchorX": 210,
+          "anchorY": 167,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Espiral de terror",
+        "motion": "spin",
+        "style": "spin",
+        "contacts": [
+          0.3,
+          0.45,
+          0.6,
+          0.75
+        ],
+        "damage": 19,
+        "reach": 150,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Gira sobre su eje con una silueta limpia y la cola recogida.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 161,
+          "cellHeight": 186,
+          "anchorX": 84,
+          "anchorY": 154,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Pesadilla descubierta",
+        "motion": "haunt",
+        "style": "fear",
+        "contacts": [
+          0.56
+        ],
+        "damage": 62,
+        "reach": 205,
+        "move": 0,
+        "duration": 1.65,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Abre todo el vientre y despliega sus tentáculos para aterrorizar a los enemigos cercanos.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 386,
+          "cellHeight": 216,
+          "anchorX": 204,
+          "anchorY": 177,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Garra espectral",
+        "Toque ectoplásmico",
+        "Golpe de sombra",
+        "Furia del más allá"
+      ],
+      [
+        "Flotación ágil",
+        "Fase veloz",
+        "Desplazamiento intangible",
+        "Vuelo de medianoche"
+      ],
+      [
+        "Velo de sombras",
+        "Ectoplasma denso",
+        "Manto de niebla",
+        "Protección fantasmal"
+      ]
+    ]
+  },
+  {
+    "id": "stinkfly",
+    "name": "Insectoide",
+    "subtitle": "GLÁNDULAS LEPIDOPTERANAS",
+    "color": "#b8d878",
+    "branches": [
+      "Aguijón",
+      "Cuatro glándulas",
+      "Vuelo de ataque"
+    ],
+    "start": [
+      0.46,
+      0.71,
+      0.34
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Nube corrosiva",
+        "motion": "toxicCloud",
+        "style": "toxin",
+        "contacts": [
+          0.38,
+          0.49,
+          0.6,
+          0.71
+        ],
+        "damage": 10,
+        "reach": 210,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Apunta los cuatro conductos al suelo y deja una nube corrosiva delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 292,
+          "cellHeight": 216,
+          "anchorX": 152,
+          "anchorY": 184,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Aguijón en arco",
+        "motion": "sting",
+        "style": "melee",
+        "contacts": [
+          0.71
+        ],
+        "damage": 45,
+        "reach": 155,
+        "move": 20,
+        "duration": 1.5,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Se eleva con las alas y clava la cola en un arco de escorpión.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 235,
+          "cellHeight": 207,
+          "anchorX": 114,
+          "anchorY": 180,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Ráfaga de cuatro ojos",
+        "motion": "spit",
+        "style": "slime",
+        "contacts": [
+          0.27,
+          0.41,
+          0.56,
+          0.73
+        ],
+        "damage": 11,
+        "reach": 300,
+        "move": 0,
+        "duration": 1.3,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Cuatro escupitajos con retrocesos distintos, uno por conducto.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 248,
+          "cellHeight": 216,
+          "anchorX": 111,
+          "anchorY": 190,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Picado venenoso",
+        "motion": "dive",
+        "style": "meteor",
+        "contacts": [
+          0.7
+        ],
+        "damage": 48,
+        "reach": 135,
+        "move": 155,
+        "duration": 1.6,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Abre las alas, sube y cae de punta con cola y veneno.",
+        "previewHeight": 131,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 264,
+          "cellHeight": 205,
+          "anchorX": 140,
+          "anchorY": 166,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Baba adherente",
+        "motion": "stickySpit",
+        "style": "sticky",
+        "contacts": [
+          0.56
+        ],
+        "damage": 34,
+        "reach": 330,
+        "move": 0,
+        "duration": 1.25,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Recoge los conductos y escupe una gran masa adhesiva hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 269,
+          "cellHeight": 228,
+          "anchorX": 101,
+          "anchorY": 161,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Barrido de cola",
+        "motion": "tailSweep",
+        "style": "spin",
+        "contacts": [
+          0.44,
+          0.65
+        ],
+        "damage": 28,
+        "reach": 170,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Afirma las cuatro patas y barre el frente con la cola.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 246,
+          "cellHeight": 244,
+          "anchorX": 117,
+          "anchorY": 155,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Lluvia tóxica",
+        "motion": "fly",
+        "style": "rain",
+        "contacts": [
+          0.36,
+          0.48,
+          0.6,
+          0.72
+        ],
+        "damage": 16,
+        "reach": 235,
+        "move": 0,
+        "duration": 1.8,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Vuela y descarga varias gotas venenosas antes de posarse.",
+        "previewHeight": 138,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 226,
+          "cellHeight": 270,
+          "anchorX": 106,
+          "anchorY": 164,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Aguijón reforzado",
+        "Glándula corrosiva",
+        "Mandíbulas letales",
+        "Veneno ancestral"
+      ],
+      [
+        "Aleteo rápido",
+        "Alas ligeras",
+        "Picado aéreo",
+        "Vuelo de cazador"
+      ],
+      [
+        "Quitina elástica",
+        "Caparazón protector",
+        "Piel resistente",
+        "Exoesqueleto supremo"
+      ]
+    ]
+  },
+  {
+    "id": "wildvine",
+    "name": "Wildvine",
+    "subtitle": "CRECIMIENTO FLORAUNA",
+    "color": "#91c784",
+    "branches": [
+      "Lianas",
+      "Raíces",
+      "Semillas"
+    ],
+    "start": [
+      0.53,
+      0.38,
+      0.58
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Jardín de raíces",
+        "motion": "root",
+        "style": "pillars",
+        "contacts": [
+          0.46,
+          0.6,
+          0.74
+        ],
+        "damage": 30,
+        "reach": 250,
+        "move": 0,
+        "duration": 1.75,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Planta los brazos y levanta raíces mayores con flores bomba.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 249,
+          "cellHeight": 197,
+          "anchorX": 120,
+          "anchorY": 180,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Látigo cruzado",
+        "motion": "whip",
+        "style": "whip",
+        "contacts": [
+          0.4,
+          0.65
+        ],
+        "damage": 25,
+        "reach": 210,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Dos látigos alternos de sus brazos vegetales que cruzan el frente.",
+        "previewHeight": 126,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 267,
+          "cellHeight": 201,
+          "anchorX": 102,
+          "anchorY": 179,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Arpón de liana",
+        "motion": "tendril",
+        "style": "pull",
+        "contacts": [
+          0.73
+        ],
+        "damage": 38,
+        "reach": 245,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Alarga una liana, atrae al rival de enfrente y termina con un puñetazo.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 270,
+          "cellHeight": 194,
+          "anchorX": 91,
+          "anchorY": 170,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Giro de zarzas",
+        "motion": "spin",
+        "style": "spin",
+        "contacts": [
+          0.3,
+          0.45,
+          0.6,
+          0.75
+        ],
+        "damage": 22,
+        "reach": 170,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Enrosca las raíces y gira los brazos con espinas.",
+        "previewHeight": 143,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 239,
+          "cellHeight": 189,
+          "anchorX": 117,
+          "anchorY": 168,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Bombas semilla",
+        "motion": "seed",
+        "style": "seed",
+        "contacts": [
+          0.4,
+          0.73
+        ],
+        "damage": 32,
+        "reach": 300,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Arranca dos semillas del cuerpo y las lanza como bombas.",
+        "previewHeight": 120,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 272,
+          "cellHeight": 181,
+          "anchorX": 97,
+          "anchorY": 163,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Jaula de espinas",
+        "motion": "vineCage",
+        "style": "prison",
+        "contacts": [
+          0.56
+        ],
+        "damage": 49,
+        "reach": 220,
+        "move": 0,
+        "duration": 1.6,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Se pega al suelo para levantar una jaula de espinas delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 254,
+          "cellHeight": 186,
+          "anchorX": 129,
+          "anchorY": 166,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Selva viva",
+        "motion": "forest",
+        "style": "garden",
+        "contacts": [
+          0.44,
+          0.56,
+          0.68,
+          0.8
+        ],
+        "damage": 29,
+        "reach": 250,
+        "move": 0,
+        "duration": 2.0,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Enraíza los brazos y hace crecer una planta carnívora que muerde al rival cercano y se retira.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 272,
+          "cellHeight": 182,
+          "anchorX": 113,
+          "anchorY": 162,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ],
+        "frameMap": [
+          0,
+          1,
+          2,
+          2,
+          2,
+          5
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Lianas cortantes",
+        "Espinas gruesas",
+        "Zarpazo vegetal",
+        "Coloso de enredaderas"
+      ],
+      [
+        "Raíces veloces",
+        "Crecimiento flexible",
+        "Brote fugitivo",
+        "Paso de jungla"
+      ],
+      [
+        "Corteza viva",
+        "Tronco flexible",
+        "Muro de raíces",
+        "Roble indomable"
+      ]
+    ]
+  },
+  {
+    "id": "blitzwolfer",
+    "name": "Blitzwolfer",
+    "subtitle": "INSTINTO LOBOAN",
+    "color": "#bbcbd9",
+    "branches": [
+      "Garras",
+      "La cacería",
+      "Garganta sónica"
+    ],
+    "start": [
+      0.52,
+      0.69,
+      0.34
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Aullido partido",
+        "motion": "jaw",
+        "style": "sonic",
+        "contacts": [
+          0.56,
+          0.69
+        ],
+        "damage": 27,
+        "reach": 280,
+        "move": 0,
+        "duration": 1.3,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Abre la boca en cuatro partes y proyecta su aullido sónico.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 254,
+          "cellHeight": 227,
+          "anchorX": 121,
+          "anchorY": 208,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Zarpazo cruzado",
+        "motion": "cross",
+        "style": "melee",
+        "contacts": [
+          0.4,
+          0.65
+        ],
+        "damage": 25,
+        "reach": 135,
+        "move": 30,
+        "duration": 1.25,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Dos arañazos diagonales, uno con cada garra, forman una X.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 241,
+          "cellHeight": 231,
+          "anchorX": 115,
+          "anchorY": 213,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Mordida de presa",
+        "motion": "bite",
+        "style": "lunge",
+        "contacts": [
+          0.56
+        ],
+        "damage": 45,
+        "reach": 115,
+        "move": 130,
+        "duration": 1.2,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Se lanza y muerde abriendo las cuatro partes de la mandíbula.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 234,
+          "cellHeight": 232,
+          "anchorX": 106,
+          "anchorY": 214,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Salto del cazador",
+        "motion": "pounce",
+        "style": "meteor",
+        "contacts": [
+          0.44,
+          0.56,
+          0.68
+        ],
+        "damage": 21,
+        "reach": 135,
+        "move": 180,
+        "duration": 1.9,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Salta al rival de enfrente, araña y muerde; después vuelve al punto de salida.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 287,
+          "cellHeight": 242,
+          "anchorX": 121,
+          "anchorY": 214,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Garras al giro",
+        "motion": "spin",
+        "style": "spin",
+        "contacts": [
+          0.32,
+          0.5,
+          0.68
+        ],
+        "damage": 23,
+        "reach": 150,
+        "move": 0,
+        "duration": 1.4,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Gira el cuerpo y ataca con las garras alrededor.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 280,
+          "cellHeight": 234,
+          "anchorX": 127,
+          "anchorY": 213,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Arrastre salvaje",
+        "motion": "grab",
+        "style": "grab",
+        "contacts": [
+          0.4,
+          0.56,
+          0.75
+        ],
+        "damage": 23,
+        "reach": 145,
+        "move": 50,
+        "duration": 1.65,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Agarra al rival, alterna arañazos y termina arrojándolo al suelo.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 253,
+          "cellHeight": 233,
+          "anchorX": 107,
+          "anchorY": 214,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Aullido de manada",
+        "motion": "packHowl",
+        "style": "sonic",
+        "contacts": [
+          0.44,
+          0.56,
+          0.7
+        ],
+        "damage": 29,
+        "reach": 350,
+        "move": 0,
+        "duration": 1.8,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Se afirma y abre toda su mandíbula para un aullido muchísimo mayor.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 274,
+          "cellHeight": 214,
+          "anchorX": 127,
+          "anchorY": 193,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Colmillos afilados",
+        "Garras de presa",
+        "Mordisco salvaje",
+        "Mandíbula ancestral"
+      ],
+      [
+        "Salto de cazador",
+        "Reflejos lupinos",
+        "Zancada depredadora",
+        "Sombra veloz"
+      ],
+      [
+        "Pelaje protector",
+        "Huesos fuertes",
+        "Resistencia de manada",
+        "Guardia de luna llena"
+      ]
+    ]
+  },
+  {
+    "id": "upgrade",
+    "name": "Ultra T",
+    "subtitle": "MORFOLOGÍA GALVÁNICA",
+    "color": "#98e499",
+    "branches": [
+      "Materia líquida",
+      "Sistemas ópticos",
+      "Metamorfosis"
+    ],
+    "start": [
+      0.62,
+      0.38,
+      0.34
+    ],
+    "skills": [
+      {
+        "id": "f",
+        "name": "Pulso de circuito",
+        "motion": "surge",
+        "style": "emp",
+        "contacts": [
+          0.56
+        ],
+        "damage": 48,
+        "reach": 160,
+        "move": 0,
+        "duration": 1.45,
+        "cost": 14,
+        "cooldown": 6,
+        "sequence": "F",
+        "description": "Se moldea como un escudo circular, emite un pulso y refuerza su defensa.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 245,
+          "cellHeight": 217,
+          "anchorX": 125,
+          "anchorY": 189,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c0",
+        "name": "Puño pistón",
+        "motion": "piston",
+        "style": "melee",
+        "contacts": [
+          0.56
+        ],
+        "damage": 45,
+        "reach": 165,
+        "move": 35,
+        "duration": 1.4,
+        "cost": 8,
+        "cooldown": 1.1,
+        "sequence": "LHL",
+        "description": "Moldea un puño pistón enorme y lo estampa hacia delante.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 274,
+          "cellHeight": 242,
+          "anchorX": 131,
+          "anchorY": 222,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Cuchilla binaria",
+        "motion": "blade",
+        "style": "melee",
+        "contacts": [
+          0.4,
+          0.65
+        ],
+        "damage": 28,
+        "reach": 175,
+        "move": 30,
+        "duration": 1.35,
+        "cost": 10,
+        "cooldown": 1.1,
+        "sequence": "HLL",
+        "description": "Forma dos cuchillas y realiza cortes cruzados.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 238,
+          "cellHeight": 241,
+          "anchorX": 122,
+          "anchorY": 222,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Cañón ocular",
+        "motion": "cannon",
+        "style": "beam",
+        "contacts": [
+          0.56,
+          0.66,
+          0.76
+        ],
+        "damage": 27,
+        "reach": 390,
+        "move": 0,
+        "duration": 1.85,
+        "cost": 12,
+        "cooldown": 1.1,
+        "sequence": "LLHH",
+        "description": "Todo el cuerpo se convierte en un cañón ocular. El rayo alcanza a todos los que cruza hasta una pared.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 269,
+          "cellHeight": 215,
+          "anchorX": 110,
+          "anchorY": 196,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Arpón de cable",
+        "motion": "tendril",
+        "style": "whip",
+        "contacts": [
+          0.27,
+          0.41,
+          0.56,
+          0.73
+        ],
+        "damage": 15,
+        "reach": 250,
+        "move": 0,
+        "duration": 1.55,
+        "cost": 14,
+        "cooldown": 1.1,
+        "sequence": "LHH",
+        "description": "Convierte los brazos en cables elásticos y golpea cuatro veces al frente.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 279,
+          "cellHeight": 211,
+          "anchorX": 104,
+          "anchorY": 192,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Barrido láser",
+        "motion": "sweep",
+        "style": "sweep",
+        "contacts": [
+          0.4,
+          0.56,
+          0.73
+        ],
+        "damage": 26,
+        "reach": 320,
+        "move": 0,
+        "duration": 1.5,
+        "cost": 16,
+        "cooldown": 1.1,
+        "sequence": "HLHL",
+        "description": "Dispara tres láseres consecutivos desde el ojo.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 261,
+          "cellHeight": 229,
+          "anchorX": 108,
+          "anchorY": 166,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Torpedo líquido",
+        "motion": "morph",
+        "style": "lunge",
+        "contacts": [
+          0.59
+        ],
+        "damage": 74,
+        "reach": 80,
+        "move": 180,
+        "duration": 1.7,
+        "cost": 18,
+        "cooldown": 1.1,
+        "sequence": "HHLH",
+        "description": "Se hace líquido y emerge con un uppercut en un punto fijo delante. Si no hay enemigo allí, falla.",
+        "previewHeight": 150,
+        "artVersion": 33,
+        "layout": {
+          "cellWidth": 238,
+          "cellHeight": 218,
+          "anchorX": 116,
+          "anchorY": 199,
+          "bodyHeight": 160
+        },
+        "frameTimes": [
+          0,
+          0.14,
+          0.3,
+          0.49,
+          0.7,
+          0.88
+        ]
+      }
+    ],
+    "statNames": [
+      [
+        "Pulso mecánico",
+        "Nanoláser focalizado",
+        "Plasma reforzado",
+        "Rayo de reactor"
+      ],
+      [
+        "Circuitos ágiles",
+        "Transmisión rápida",
+        "Procesador cinético",
+        "Velocidad de datos"
+      ],
+      [
+        "Malla de nanitos",
+        "Blindaje adaptable",
+        "Escudo mecatrónico",
+        "Armadura digital"
+      ]
+    ]
+  }
+]
